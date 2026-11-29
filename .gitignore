@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.Python
+.DS_Store
+*.egg-info/
+dist/
+build/
+
+# облака слов много весят, основные картинки оставляем
+output/*_cloud.png
