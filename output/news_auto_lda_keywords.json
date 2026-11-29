@@ -3,44 +3,44 @@
     "topic": 0,
     "keywords": [
       {
-        "word": "watch",
-        "weight": 8.049999999199445
+        "word": "experts",
+        "weight": 17.14230496131308
       },
       {
-        "word": "stadium",
-        "weight": 8.049999999199445
+        "word": "remote",
+        "weight": 10.96978626936212
       },
       {
-        "word": "championship",
-        "weight": 8.049999999199445
+        "word": "security",
+        "weight": 10.142294041225409
       },
       {
-        "word": "final",
-        "weight": 8.049999999199445
+        "word": "outdated",
+        "weight": 10.142294041225409
       },
       {
-        "word": "filled",
-        "weight": 8.049999999199445
+        "word": "firmware",
+        "weight": 10.142294041225409
       },
       {
-        "word": "fans",
-        "weight": 8.049999999199445
+        "word": "attacks",
+        "weight": 10.142294041225409
       },
       {
-        "word": "clubs",
-        "weight": 8.049999999199445
+        "word": "expose",
+        "weight": 10.142294041225409
       },
       {
-        "word": "team",
-        "weight": 7.05000000046531
+        "word": "warn",
+        "weight": 10.142294041225409
       },
       {
-        "word": "tests",
-        "weight": 7.049999999500805
+        "word": "draw",
+        "weight": 9.142857029212404
       },
       {
-        "word": "key",
-        "weight": 7.049999999500805
+        "word": "tense",
+        "weight": 9.142857029212404
       }
     ]
   },
@@ -49,43 +49,43 @@
     "keywords": [
       {
         "word": "computing",
-        "weight": 15.622818889400385
-      },
-      {
-        "word": "researchers",
-        "weight": 13.050000000788412
+        "weight": 15.426792305907306
       },
       {
         "word": "speed",
-        "weight": 13.050000000788412
+        "weight": 13.14294744710139
       },
       {
-        "word": "apps",
-        "weight": 13.049999999218826
-      },
-      {
-        "word": "cloud",
-        "weight": 13.049999999218826
+        "word": "researchers",
+        "weight": 13.14294744710139
       },
       {
         "word": "responsive",
-        "weight": 13.049999999218826
+        "weight": 13.142343282072364
       },
       {
         "word": "mobile",
-        "weight": 13.049999999218826
+        "weight": 13.142343282072364
+      },
+      {
+        "word": "cloud",
+        "weight": 13.142343282072364
       },
       {
         "word": "make",
-        "weight": 13.049999999218826
+        "weight": 13.142343282072364
+      },
+      {
+        "word": "apps",
+        "weight": 13.142343282072364
       },
       {
         "word": "centers",
-        "weight": 8.476510080387172
+        "weight": 12.703292835876614
       },
       {
-        "word": "creative",
-        "weight": 8.04999999828492
+        "word": "free",
+        "weight": 12.142438375580817
       }
     ]
   },
@@ -94,43 +94,43 @@
     "keywords": [
       {
         "word": "models",
-        "weight": 15.425398959657
+        "weight": 15.922184201448706
       },
       {
-        "word": "built",
-        "weight": 8.049999998888381
+        "word": "everyday",
+        "weight": 14.142482521211932
       },
       {
-        "word": "prototype",
-        "weight": 8.049999998888381
+        "word": "life",
+        "weight": 14.142482521211932
       },
       {
-        "word": "connection",
-        "weight": 8.049999998888381
+        "word": "young",
+        "weight": 12.142778446296298
       },
       {
-        "word": "runs",
-        "weight": 8.049999998888381
+        "word": "network",
+        "weight": 12.081907013882233
       },
       {
-        "word": "learning",
-        "weight": 8.049999998888381
+        "word": "report",
+        "weight": 8.750405071181463
       },
       {
-        "word": "machine",
-        "weight": 8.049999998888381
+        "word": "local",
+        "weight": 8.225438052318198
       },
       {
-        "word": "engineers",
-        "weight": 7.825082544190846
+        "word": "routines",
+        "weight": 8.14287527630131
       },
       {
-        "word": "open",
-        "weight": 7.633561962546791
+        "word": "bring",
+        "weight": 8.142628735428007
       },
       {
-        "word": "toolkit",
-        "weight": 7.049999999694262
+        "word": "authors",
+        "weight": 8.142628735428007
       }
     ]
   },
@@ -138,44 +138,44 @@
     "topic": 3,
     "keywords": [
       {
-        "word": "transparency",
-        "weight": 10.04999999983287
-      },
-      {
-        "word": "parliamentary",
-        "weight": 10.04999999983287
-      },
-      {
-        "word": "committee",
-        "weight": 10.04999999983287
-      },
-      {
-        "word": "lobbying",
-        "weight": 10.04999999983287
-      },
-      {
-        "word": "financing",
-        "weight": 10.04999999983287
-      },
-      {
-        "word": "reviewed",
-        "weight": 10.04999999983287
-      },
-      {
-        "word": "rules",
-        "weight": 10.04999999983287
-      },
-      {
-        "word": "campaign",
-        "weight": 9.830565222061555
-      },
-      {
         "word": "public",
-        "weight": 5.508875116787989
+        "weight": 15.797602023777662
+      },
+      {
+        "word": "housing",
+        "weight": 12.142727645553034
+      },
+      {
+        "word": "promised",
+        "weight": 12.142727645553034
+      },
+      {
+        "word": "protests",
+        "weight": 12.142727645553034
+      },
+      {
+        "word": "clearer",
+        "weight": 12.142727645553034
+      },
+      {
+        "word": "communication",
+        "weight": 12.142727645553034
+      },
+      {
+        "word": "officials",
+        "weight": 12.142727645553034
       },
       {
         "word": "costs",
-        "weight": 5.050000000530519
+        "weight": 11.689709984311051
+      },
+      {
+        "word": "transparency",
+        "weight": 10.142793273771579
+      },
+      {
+        "word": "lobbying",
+        "weight": 10.142793273771579
       }
     ]
   },
@@ -184,43 +184,43 @@
     "keywords": [
       {
         "word": "demand",
-        "weight": 13.049999999382758
+        "weight": 16.142580858109447
+      },
+      {
+        "word": "data",
+        "weight": 14.027719881124519
+      },
+      {
+        "word": "open",
+        "weight": 13.487689180329856
       },
       {
         "word": "rates",
-        "weight": 9.049999999192595
+        "weight": 12.143351426726513
       },
       {
         "word": "mortgages",
-        "weight": 9.04999999899761
-      },
-      {
-        "word": "consumer",
-        "weight": 9.04999999899761
-      },
-      {
-        "word": "cool",
-        "weight": 9.04999999899761
-      },
-      {
-        "word": "credit",
-        "weight": 9.04999999899761
-      },
-      {
-        "word": "raised",
-        "weight": 9.04999999899761
+        "weight": 12.142651366656816
       },
       {
         "word": "banks",
-        "weight": 9.04999999899761
+        "weight": 12.142651366656816
       },
       {
         "word": "lending",
-        "weight": 9.04999999899761
+        "weight": 12.142651366656816
       },
       {
-        "word": "engineers",
-        "weight": 7.274917455074405
+        "word": "cool",
+        "weight": 12.142651366656816
+      },
+      {
+        "word": "consumer",
+        "weight": 12.142651366656816
+      },
+      {
+        "word": "raised",
+        "weight": 12.142651366656816
       }
     ]
   },
@@ -229,43 +229,43 @@
     "keywords": [
       {
         "word": "improve",
-        "weight": 12.210102625223877
+        "weight": 15.142877884652641
       },
       {
-        "word": "counseling",
-        "weight": 10.049999999110046
+        "word": "routes",
+        "weight": 13.14256789456133
       },
       {
-        "word": "sessions",
-        "weight": 10.049999999110046
+        "word": "biologists",
+        "weight": 13.14256789456133
       },
       {
-        "word": "added",
-        "weight": 10.049999999110046
+        "word": "birds",
+        "weight": 13.14256789456133
       },
       {
-        "word": "health",
-        "weight": 10.049999999110046
+        "word": "tracked",
+        "weight": 13.14256789456133
+      },
+      {
+        "word": "coastal",
+        "weight": 13.14256789456133
+      },
+      {
+        "word": "migration",
+        "weight": 13.14256789456133
+      },
+      {
+        "word": "wetlands",
+        "weight": 13.14256789456133
+      },
+      {
+        "word": "areas",
+        "weight": 13.14256789456133
       },
       {
         "word": "term",
-        "weight": 10.049999999110046
-      },
-      {
-        "word": "short",
-        "weight": 10.049999999110046
-      },
-      {
-        "word": "mental",
-        "weight": 10.049999999110046
-      },
-      {
-        "word": "group",
-        "weight": 10.049999999110046
-      },
-      {
-        "word": "clinics",
-        "weight": 10.049999999110046
+        "weight": 10.142505351254847
       }
     ]
   },
@@ -273,629 +273,44 @@
     "topic": 6,
     "keywords": [
       {
-        "word": "daily",
-        "weight": 9.049999999411844
+        "word": "match",
+        "weight": 13.495439674520691
       },
-      {
-        "word": "better",
-        "weight": 9.049999999411844
-      },
-      {
-        "word": "memory",
-        "weight": 9.049999999411844
-      },
-      {
-        "word": "study",
-        "weight": 9.049999999411844
-      },
-      {
-        "word": "improved",
-        "weight": 9.049999999411844
-      },
-      {
-        "word": "quality",
-        "weight": 9.049999999411844
-      },
-      {
-        "word": "sleep",
-        "weight": 9.049999999411844
-      },
-      {
-        "word": "links",
-        "weight": 9.049999999411844
-      },
-      {
-        "word": "focus",
-        "weight": 9.04999999902373
-      },
-      {
-        "word": "experts",
-        "weight": 7.050000001338256
-      }
-    ]
-  },
-  {
-    "topic": 7,
-    "keywords": [
       {
         "word": "tight",
-        "weight": 11.049999999525303
-      },
-      {
-        "word": "local",
-        "weight": 11.049999998987717
-      },
-      {
-        "word": "strong",
-        "weight": 11.049999998894227
+        "weight": 11.143166964865184
       },
       {
         "word": "won",
-        "weight": 11.049999998894227
+        "weight": 11.14264675116107
       },
       {
         "word": "half",
-        "weight": 11.049999998894227
-      },
-      {
-        "word": "goal",
-        "weight": 11.049999998894227
-      },
-      {
-        "word": "defense",
-        "weight": 11.049999998894227
+        "weight": 11.14264675116107
       },
       {
         "word": "late",
-        "weight": 11.049999998894227
+        "weight": 11.14264675116107
+      },
+      {
+        "word": "defense",
+        "weight": 11.14264675116107
+      },
+      {
+        "word": "strong",
+        "weight": 11.14264675116107
+      },
+      {
+        "word": "goal",
+        "weight": 11.14264675116107
       },
       {
         "word": "second",
-        "weight": 11.049999998894227
+        "weight": 11.14264675116107
       },
-      {
-        "word": "match",
-        "weight": 10.602908809334068
-      }
-    ]
-  },
-  {
-    "topic": 8,
-    "keywords": [
-      {
-        "word": "astronomers",
-        "weight": 10.049999999237928
-      },
-      {
-        "word": "distant",
-        "weight": 10.049999999237928
-      },
-      {
-        "word": "unusual",
-        "weight": 10.049999999237928
-      },
-      {
-        "word": "observed",
-        "weight": 10.049999999237928
-      },
-      {
-        "word": "formation",
-        "weight": 10.049999999237928
-      },
-      {
-        "word": "star",
-        "weight": 10.049999999237928
-      },
-      {
-        "word": "galaxy",
-        "weight": 10.049999999237928
-      },
-      {
-        "word": "rates",
-        "weight": 10.049999999007275
-      },
-      {
-        "word": "shortages",
-        "weight": 9.049999999329962
-      },
-      {
-        "word": "market",
-        "weight": 9.049999999276583
-      }
-    ]
-  },
-  {
-    "topic": 9,
-    "keywords": [
-      {
-        "word": "migration",
-        "weight": 13.049999999176409
-      },
-      {
-        "word": "routes",
-        "weight": 13.049999999176409
-      },
-      {
-        "word": "coastal",
-        "weight": 13.049999999176409
-      },
-      {
-        "word": "tracked",
-        "weight": 13.049999999176409
-      },
-      {
-        "word": "birds",
-        "weight": 13.049999999176409
-      },
-      {
-        "word": "wetlands",
-        "weight": 13.049999999176409
-      },
-      {
-        "word": "biologists",
-        "weight": 13.049999999176409
-      },
-      {
-        "word": "areas",
-        "weight": 13.049999999176409
-      },
-      {
-        "word": "data",
-        "weight": 9.049999997593419
-      },
-      {
-        "word": "open",
-        "weight": 6.935895097312626
-      }
-    ]
-  },
-  {
-    "topic": 10,
-    "keywords": [
-      {
-        "word": "focus",
-        "weight": 8.04999999976381
-      },
-      {
-        "word": "piece",
-        "weight": 8.049999999375691
-      },
-      {
-        "word": "set",
-        "weight": 8.049999999375691
-      },
-      {
-        "word": "coach",
-        "weight": 8.049999999375691
-      },
-      {
-        "word": "week",
-        "weight": 8.049999999375691
-      },
-      {
-        "word": "stamina",
-        "weight": 8.049999999375691
-      },
-      {
-        "word": "tactics",
-        "weight": 8.049999999375691
-      },
-      {
-        "word": "training",
-        "weight": 8.049999999375691
-      },
-      {
-        "word": "routines",
-        "weight": 6.755017185903849
-      },
-      {
-        "word": "analysts",
-        "weight": 5.049999999555927
-      }
-    ]
-  },
-  {
-    "topic": 11,
-    "keywords": [
-      {
-        "word": "sentiment",
-        "weight": 10.049999999265687
-      },
-      {
-        "word": "currency",
-        "weight": 10.049999999265687
-      },
-      {
-        "word": "investor",
-        "weight": 10.049999999265687
-      },
-      {
-        "word": "cautious",
-        "weight": 10.049999999265687
-      },
-      {
-        "word": "major",
-        "weight": 10.049999999265687
-      },
-      {
-        "word": "peers",
-        "weight": 10.049999999265687
-      },
-      {
-        "word": "moved",
-        "weight": 10.049999999265687
-      },
-      {
-        "word": "little",
-        "weight": 10.049999999265687
-      },
-      {
-        "word": "amid",
-        "weight": 10.049999999265687
-      },
-      {
-        "word": "injuries",
-        "weight": 5.0499999989063165
-      }
-    ]
-  },
-  {
-    "topic": 12,
-    "keywords": [
       {
         "word": "local",
-        "weight": 8.776989414788941
-      },
-      {
-        "word": "young",
-        "weight": 8.04999999933821
-      },
-      {
-        "word": "bring",
-        "weight": 8.0499999992379
-      },
-      {
-        "word": "libraries",
-        "weight": 8.0499999992379
-      },
-      {
-        "word": "host",
-        "weight": 8.0499999992379
-      },
-      {
-        "word": "nights",
-        "weight": 8.0499999992379
-      },
-      {
-        "word": "authors",
-        "weight": 8.0499999992379
-      },
-      {
-        "word": "readers",
-        "weight": 8.0499999992379
-      },
-      {
-        "word": "reading",
-        "weight": 8.0499999992379
-      },
-      {
-        "word": "costs",
-        "weight": 7.050000000192634
-      }
-    ]
-  },
-  {
-    "topic": 13,
-    "keywords": [
-      {
-        "word": "higher",
-        "weight": 10.050000002859665
-      },
-      {
-        "word": "report",
-        "weight": 8.15693464685293
-      },
-      {
-        "word": "contracts",
-        "weight": 8.049999999632105
-      },
-      {
-        "word": "industrial",
-        "weight": 8.049999999632105
-      },
-      {
-        "word": "orders",
-        "weight": 8.049999999632105
-      },
-      {
-        "word": "equipment",
-        "weight": 8.049999999632105
-      },
-      {
-        "word": "export",
-        "weight": 8.049999999632105
-      },
-      {
-        "word": "manufacturers",
-        "weight": 8.049999999632105
-      },
-      {
-        "word": "stable",
-        "weight": 5.050000000649174
-      },
-      {
-        "word": "moderate",
-        "weight": 5.050000000330555
-      }
-    ]
-  },
-  {
-    "topic": 14,
-    "keywords": [
-      {
-        "word": "match",
-        "weight": 11.497091188937663
-      },
-      {
-        "word": "scored",
-        "weight": 11.049999998572984
-      },
-      {
-        "word": "named",
-        "weight": 11.049999998572984
-      },
-      {
-        "word": "twice",
-        "weight": 11.049999998572984
-      },
-      {
-        "word": "game",
-        "weight": 11.049999998572984
-      },
-      {
-        "word": "player",
-        "weight": 11.049999998572984
-      },
-      {
-        "word": "man",
-        "weight": 11.049999998572984
-      },
-      {
-        "word": "yesterday",
-        "weight": 11.049999998572984
-      },
-      {
-        "word": "young",
-        "weight": 11.049999998472668
-      },
-      {
-        "word": "hockey",
-        "weight": 7.049999989006002
-      }
-    ]
-  },
-  {
-    "topic": 15,
-    "keywords": [
-      {
-        "word": "cards",
-        "weight": 9.049999998686879
-      },
-      {
-        "word": "ended",
-        "weight": 9.049999998686879
-      },
-      {
-        "word": "issued",
-        "weight": 9.049999998686879
-      },
-      {
-        "word": "yellow",
-        "weight": 9.049999998686879
-      },
-      {
-        "word": "draw",
-        "weight": 9.049999998686879
-      },
-      {
-        "word": "derby",
-        "weight": 9.049999998686879
-      },
-      {
-        "word": "tense",
-        "weight": 9.049999998686879
-      },
-      {
-        "word": "referee",
-        "weight": 9.049999998686879
-      },
-      {
-        "word": "improve",
-        "weight": 8.050000000970003
-      },
-      {
-        "word": "performance",
-        "weight": 8.049999999358473
-      }
-    ]
-  },
-  {
-    "topic": 16,
-    "keywords": [
-      {
-        "word": "support",
-        "weight": 15.050000000199832
-      },
-      {
-        "word": "public",
-        "weight": 10.697104813126929
-      },
-      {
-        "word": "debated",
-        "weight": 10.049999999010787
-      },
-      {
-        "word": "lawmakers",
-        "weight": 10.049999999010787
-      },
-      {
-        "word": "families",
-        "weight": 10.049999999010787
-      },
-      {
-        "word": "income",
-        "weight": 10.049999999010787
-      },
-      {
-        "word": "spending",
-        "weight": 10.049999999010787
-      },
-      {
-        "word": "low",
-        "weight": 10.049999999010787
-      },
-      {
-        "word": "social",
-        "weight": 10.049999999010787
-      },
-      {
-        "word": "city",
-        "weight": 8.050000001263813
-      }
-    ]
-  },
-  {
-    "topic": 17,
-    "keywords": [
-      {
-        "word": "sold",
-        "weight": 8.049999999467342
-      },
-      {
-        "word": "theatre",
-        "weight": 8.049999999467342
-      },
-      {
-        "word": "cast",
-        "weight": 8.049999999467342
-      },
-      {
-        "word": "design",
-        "weight": 8.049999999467342
-      },
-      {
-        "word": "premiere",
-        "weight": 8.049999999467342
-      },
-      {
-        "word": "praised",
-        "weight": 8.049999999467342
-      },
-      {
-        "word": "popular",
-        "weight": 8.049999999467342
-      },
-      {
-        "word": "critics",
-        "weight": 8.049999999467342
-      },
-      {
-        "word": "stage",
-        "weight": 8.049999999467342
-      },
-      {
-        "word": "sound",
-        "weight": 6.049999999353061
-      }
-    ]
-  },
-  {
-    "topic": 18,
-    "keywords": [
-      {
-        "word": "classical",
-        "weight": 13.049999998848133
-      },
-      {
-        "word": "pieces",
-        "weight": 13.049999998848133
-      },
-      {
-        "word": "musicians",
-        "weight": 13.049999998848133
-      },
-      {
-        "word": "outdoor",
-        "weight": 13.049999998848133
-      },
-      {
-        "word": "covers",
-        "weight": 13.049999998848133
-      },
-      {
-        "word": "modern",
-        "weight": 13.049999998848133
-      },
-      {
-        "word": "prepared",
-        "weight": 13.049999998848133
-      },
-      {
-        "word": "concert",
-        "weight": 13.049999998848133
-      },
-      {
-        "word": "featuring",
-        "weight": 13.049999998848133
-      },
-      {
-        "word": "meals",
-        "weight": 10.04999999882302
-      }
-    ]
-  },
-  {
-    "topic": 19,
-    "keywords": [
-      {
-        "word": "progress",
-        "weight": 5.049999999669192
-      },
-      {
-        "word": "criticized",
-        "weight": 5.049999999669192
-      },
-      {
-        "word": "changes",
-        "weight": 5.049999999669192
-      },
-      {
-        "word": "leaders",
-        "weight": 5.049999999669192
-      },
-      {
-        "word": "policy",
-        "weight": 5.049999999669192
-      },
-      {
-        "word": "cabinet",
-        "weight": 5.049999999669192
-      },
-      {
-        "word": "opposition",
-        "weight": 5.049999999669192
-      },
-      {
-        "word": "education",
-        "weight": 5.049999999669192
-      },
-      {
-        "word": "slow",
-        "weight": 5.049999999669192
-      },
-      {
-        "word": "services",
-        "weight": 1.0500000004127439
+        "weight": 10.749908490202948
       }
     ]
   }
