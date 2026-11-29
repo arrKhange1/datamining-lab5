@@ -1,0 +1,12 @@
+[
+  {
+    "method": "lda",
+    "topics": 10,
+    "coherence": 0.3544768414607754
+  },
+  {
+    "method": "nmf",
+    "topics": 10,
+    "coherence": 0.3544768414607754
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "topic": 0,
+    "keywords": [
+      {
+        "word": "reinforced",
+        "weight": 1.6492596028687372
+      },
+      {
+        "word": "seams",
+        "weight": 1.6492596028687372
+      },
+      {
+        "word": "notes",
+        "weight": 1.6492596028687372
+      },
+      {
+        "word": "feedback",
+        "weight": 1.6492596028687372
+      },
+      {
+        "word": "price",
+        "weight": 1.6492596028687372
+      },
+      {
+        "word": "cut",
+        "weight": 1.6492596028687372
+      },
+      {
+        "word": "classic",
+        "weight": 1.5943446995204105
+      },
+      {
+        "word": "modern",
+        "weight": 1.4256109684153992
+      },
+      {
+        "word": "good",
+        "weight": 1.3923926601276582
+      },
+      {
+        "word": "quality",
+        "weight": 1.3272218314343345
+      }
+    ]
+  },
+  {
+    "topic": 1,
+    "keywords": [
+      {
+        "word": "published",
+        "weight": 0.691306477774681
+      },
+      {
+        "word": "confirmation",
+        "weight": 0.6573735909206162
+      },
+      {
+        "word": "official",
+        "weight": 0.6573735909206162
+      },
+      {
+        "word": "details",
+        "weight": 0.6573735909206162
+      },
+      {
+        "word": "models",
+        "weight": 0.21695740353403128
+      },
+      {
+        "word": "public",
+        "weight": 0.19099096327086315
+      },
+      {
+        "word": "researchers",
+        "weight": 0.1878251273571515
+      },
+      {
+        "word": "speed",
+        "weight": 0.1878251273571515
+      },
+      {
+        "word": "open",
+        "weight": 0.17405882928820174
+      },
+      {
+        "word": "rates",
+        "weight": 0.1716327664180403
+      }
+    ]
+  },
+  {
+    "topic": 2,
+    "keywords": [
+      {
+        "word": "family",
+        "weight": 0.7444417607865819
+      },
+      {
+        "word": "flavor",
+        "weight": 0.7444417607865819
+      },
+      {
+        "word": "according",
+        "weight": 0.7444417607865819
+      },
+      {
+        "word": "assorted",
+        "weight": 0.7444417607865819
+      },
+      {
+        "word": "dinners",
+        "weight": 0.7444417607865819
+      },
+      {
+        "word": "rich",
+        "weight": 0.7444417607865819
+      },
+      {
+        "word": "storage",
+        "weight": 0.7310970048092396
+      },
+      {
+        "word": "easy",
+        "weight": 0.6935897248204376
+      },
+      {
+        "word": "set",
+        "weight": 0.6737794180310974
+      },
+      {
+        "word": "mix",
+        "weight": 0.6516891224579577
+      }
+    ]
+  },
+  {
+    "topic": 3,
+    "keywords": [
+      {
+        "word": "diagrams",
+        "weight": 0.5131772835095421
+      },
+      {
+        "word": "covering",
+        "weight": 0.5131772835095421
+      },
+      {
+        "word": "basics",
+        "weight": 0.5131772835095421
+      },
+      {
+        "word": "helpful",
+        "weight": 0.5131772835095421
+      },
+      {
+        "word": "included",
+        "weight": 0.5131772835095421
+      },
+      {
+        "word": "book",
+        "weight": 0.5131772835095421
+      },
+      {
+        "word": "reference",
+        "weight": 0.5131772835095421
+      },
+      {
+        "word": "beginners",
+        "weight": 0.4863734441499337
+      },
+      {
+        "word": "students",
+        "weight": 0.4863047174468255
+      },
+      {
+        "word": "learning",
+        "weight": 0.4087296935632258
+      }
+    ]
+  },
+  {
+    "topic": 4,
+    "keywords": [
+      {
+        "word": "updates",
+        "weight": 0.783862391222126
+      },
+      {
+        "word": "control",
+        "weight": 0.783862391222126
+      },
+      {
+        "word": "interface",
+        "weight": 0.783862391222126
+      },
+      {
+        "word": "automatic",
+        "weight": 0.783862391222126
+      },
+      {
+        "word": "praise",
+        "weight": 0.783862391222126
+      },
+      {
+        "word": "reliable",
+        "weight": 0.783862391222126
+      },
+      {
+        "word": "smart",
+        "weight": 0.783862391222126
+      },
+      {
+        "word": "connection",
+        "weight": 0.728687718429575
+      },
+      {
+        "word": "app",
+        "weight": 0.67326393602604
+      },
+      {
+        "word": "charger",
+        "weight": 0.6006730229826897
+      }
+    ]
+  },
+  {
+    "topic": 5,
+    "keywords": [
+      {
+        "word": "clear",
+        "weight": 1.0583765049310299
+      },
+      {
+        "word": "simple",
+        "weight": 1.014736290311722
+      },
+      {
+        "word": "setup",
+        "weight": 1.014736290311722
+      },
+      {
+        "word": "sound",
+        "weight": 0.961931561064516
+      },
+      {
+        "word": "travel",
+        "weight": 0.6032137381211106
+      },
+      {
+        "word": "noise",
+        "weight": 0.507368145155861
+      },
+      {
+        "word": "office",
+        "weight": 0.507368145155861
+      },
+      {
+        "word": "canceling",
+        "weight": 0.507368145155861
+      },
+      {
+        "word": "work",
+        "weight": 0.507368145155861
+      },
+      {
+        "word": "battery",
+        "weight": 0.4828611459688552
+      }
+    ]
+  },
+  {
+    "topic": 6,
+    "keywords": [
+      {
+        "word": "resistance",
+        "weight": 0.7441493305984328
+      },
+      {
+        "word": "bands",
+        "weight": 0.7441493305984328
+      },
+      {
+        "word": "dumbbells",
+        "weight": 0.47039017902494784
+      },
+      {
+        "word": "highly",
+        "weight": 0.45918538256334157
+      },
+      {
+        "word": "value",
+        "weight": 0.45918538256334157
+      },
+      {
+        "word": "rate",
+        "weight": 0.45918538256334157
+      },
+      {
+        "word": "lasts",
+        "weight": 0.44445938925194045
+      },
+      {
+        "word": "weather",
+        "weight": 0.44445938925194045
+      },
+      {
+        "word": "wet",
+        "weight": 0.44445938925194045
+      },
+      {
+        "word": "rough",
+        "weight": 0.44445938925194045
+      }
+    ]
+  },
+  {
+    "topic": 7,
+    "keywords": [
+      {
+        "word": "buyers",
+        "weight": 0.573227219214059
+      },
+      {
+        "word": "like",
+        "weight": 0.5284902819070196
+      },
+      {
+        "word": "mug",
+        "weight": 0.435023147255965
+      },
+      {
+        "word": "kitchen",
+        "weight": 0.39282724537222424
+      },
+      {
+        "word": "multifunction",
+        "weight": 0.39282724537222424
+      },
+      {
+        "word": "build",
+        "weight": 0.39282724537222424
+      },
+      {
+        "word": "living",
+        "weight": 0.39282724537222424
+      },
+      {
+        "word": "room",
+        "weight": 0.39282724537222424
+      },
+      {
+        "word": "suitable",
+        "weight": 0.39282724537222424
+      },
+      {
+        "word": "solid",
+        "weight": 0.39282724537222424
+      }
+    ]
+  },
+  {
+    "topic": 8,
+    "keywords": [
+      {
+        "word": "true",
+        "weight": 0.762989981572516
+      },
+      {
+        "word": "size",
+        "weight": 0.762989981572516
+      },
+      {
+        "word": "fits",
+        "weight": 0.762989981572516
+      },
+      {
+        "word": "washes",
+        "weight": 0.762989981572516
+      },
+      {
+        "word": "wear",
+        "weight": 0.381494990786258
+      },
+      {
+        "word": "soft",
+        "weight": 0.381494990786258
+      },
+      {
+        "word": "cotton",
+        "weight": 0.381494990786258
+      },
+      {
+        "word": "comfortable",
+        "weight": 0.35513584995557157
+      },
+      {
+        "word": "everyday",
+        "weight": 0.3361654871323922
+      },
+      {
+        "word": "shirt",
+        "weight": 0.33048630658369244
+      }
+    ]
+  },
+  {
+    "topic": 9,
+    "keywords": [
+      {
+        "word": "durable",
+        "weight": 0.698967223622468
+      },
+      {
+        "word": "space",
+        "weight": 0.6522206857664921
+      },
+      {
+        "word": "saves",
+        "weight": 0.6522206857664921
+      },
+      {
+        "word": "assembly",
+        "weight": 0.6522206857664921
+      },
+      {
+        "word": "apartments",
+        "weight": 0.6522206857664921
+      },
+      {
+        "word": "straightforward",
+        "weight": 0.6522206857664921
+      },
+      {
+        "word": "small",
+        "weight": 0.6254378903032207
+      },
+      {
+        "word": "stable",
+        "weight": 0.5982833413686717
+      },
+      {
+        "word": "box",
+        "weight": 0.5964796489422445
+      },
+      {
+        "word": "storage",
+        "weight": 0.4513026943472732
+      }
+    ]
+  }
+]

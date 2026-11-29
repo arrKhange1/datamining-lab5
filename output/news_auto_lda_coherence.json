@@ -1,0 +1,5 @@
+{
+  "method": "lda",
+  "topics": 20,
+  "coherence_c_v": 0.5814914823933017
+}

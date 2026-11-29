@@ -1,0 +1,5 @@
+{
+  "kmeans_vs_hier": 0.3333333333333333,
+  "kmeans_vs_spectral": 0.4444444444444444,
+  "hier_vs_spectral": 0.0
+}

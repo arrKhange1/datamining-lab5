@@ -1,0 +1,452 @@
+[
+  {
+    "topic": 0,
+    "keywords": [
+      {
+        "word": "published",
+        "weight": 58.90584542257371
+      },
+      {
+        "word": "confirmation",
+        "weight": 55.839408153917574
+      },
+      {
+        "word": "details",
+        "weight": 55.83940815391707
+      },
+      {
+        "word": "official",
+        "weight": 55.83940815391665
+      },
+      {
+        "word": "options",
+        "weight": 22.09997764935127
+      },
+      {
+        "word": "models",
+        "weight": 19.93965199617984
+      },
+      {
+        "word": "designed",
+        "weight": 18.09997464189871
+      },
+      {
+        "word": "open",
+        "weight": 14.323267990438705
+      },
+      {
+        "word": "engineers",
+        "weight": 13.099959584618674
+      },
+      {
+        "word": "improve",
+        "weight": 12.644078781839745
+      }
+    ]
+  },
+  {
+    "topic": 1,
+    "keywords": [
+      {
+        "word": "published",
+        "weight": 32.69514230846706
+      },
+      {
+        "word": "official",
+        "weight": 31.04056799540718
+      },
+      {
+        "word": "details",
+        "weight": 31.040567995406047
+      },
+      {
+        "word": "confirmation",
+        "weight": 31.040567995404622
+      },
+      {
+        "word": "sneakers",
+        "weight": 16.099634722001504
+      },
+      {
+        "word": "computing",
+        "weight": 15.77838240632021
+      },
+      {
+        "word": "cloud",
+        "weight": 13.09999383764248
+      },
+      {
+        "word": "mobile",
+        "weight": 13.09999383764248
+      },
+      {
+        "word": "apps",
+        "weight": 13.09999383764248
+      },
+      {
+        "word": "responsive",
+        "weight": 13.09999383764248
+      }
+    ]
+  },
+  {
+    "topic": 2,
+    "keywords": [
+      {
+        "word": "published",
+        "weight": 46.21515765728731
+      },
+      {
+        "word": "confirmation",
+        "weight": 44.30545157211333
+      },
+      {
+        "word": "details",
+        "weight": 44.305451572113064
+      },
+      {
+        "word": "official",
+        "weight": 44.30545157211285
+      },
+      {
+        "word": "public",
+        "weight": 22.10003725440613
+      },
+      {
+        "word": "costs",
+        "weight": 21.099996622522923
+      },
+      {
+        "word": "demand",
+        "weight": 12.94698264605518
+      },
+      {
+        "word": "rates",
+        "weight": 12.100006469952403
+      },
+      {
+        "word": "banks",
+        "weight": 12.099995791262286
+      },
+      {
+        "word": "consumer",
+        "weight": 12.099995791262286
+      }
+    ]
+  },
+  {
+    "topic": 3,
+    "keywords": [
+      {
+        "word": "published",
+        "weight": 58.09571976577965
+      },
+      {
+        "word": "confirmation",
+        "weight": 54.24609849127404
+      },
+      {
+        "word": "details",
+        "weight": 54.24609849127226
+      },
+      {
+        "word": "official",
+        "weight": 54.24609849127109
+      },
+      {
+        "word": "local",
+        "weight": 20.700607508505474
+      },
+      {
+        "word": "pieces",
+        "weight": 13.099990242412833
+      },
+      {
+        "word": "prepared",
+        "weight": 13.099990242412833
+      },
+      {
+        "word": "classical",
+        "weight": 13.099990242412833
+      },
+      {
+        "word": "concert",
+        "weight": 13.099990242412833
+      },
+      {
+        "word": "musicians",
+        "weight": 13.099990242412833
+      }
+    ]
+  },
+  {
+    "topic": 4,
+    "keywords": [
+      {
+        "word": "rate",
+        "weight": 23.265983404014165
+      },
+      {
+        "word": "value",
+        "weight": 23.265983404014165
+      },
+      {
+        "word": "highly",
+        "weight": 23.265983404014165
+      },
+      {
+        "word": "quality",
+        "weight": 17.33675377395742
+      },
+      {
+        "word": "modern",
+        "weight": 15.100153535157446
+      },
+      {
+        "word": "classic",
+        "weight": 15.100111502333853
+      },
+      {
+        "word": "good",
+        "weight": 15.100024515767219
+      },
+      {
+        "word": "feedback",
+        "weight": 15.099999170169438
+      },
+      {
+        "word": "price",
+        "weight": 15.099999170169438
+      },
+      {
+        "word": "cut",
+        "weight": 15.099999170169438
+      }
+    ]
+  },
+  {
+    "topic": 5,
+    "keywords": [
+      {
+        "word": "rate",
+        "weight": 51.42391693289587
+      },
+      {
+        "word": "highly",
+        "weight": 51.42391693289587
+      },
+      {
+        "word": "value",
+        "weight": 51.42391693289587
+      },
+      {
+        "word": "machine",
+        "weight": 26.09993783889313
+      },
+      {
+        "word": "learning",
+        "weight": 26.09993783889313
+      },
+      {
+        "word": "connection",
+        "weight": 24.099964871500035
+      },
+      {
+        "word": "built",
+        "weight": 23.099965254797578
+      },
+      {
+        "word": "bands",
+        "weight": 22.09998254828712
+      },
+      {
+        "word": "resistance",
+        "weight": 22.09998254828712
+      },
+      {
+        "word": "outdoor",
+        "weight": 19.087463484085983
+      }
+    ]
+  },
+  {
+    "topic": 6,
+    "keywords": [
+      {
+        "word": "storage",
+        "weight": 28.100119587075806
+      },
+      {
+        "word": "set",
+        "weight": 28.10011753177385
+      },
+      {
+        "word": "easy",
+        "weight": 28.100054961581176
+      },
+      {
+        "word": "family",
+        "weight": 28.09999999962203
+      },
+      {
+        "word": "assorted",
+        "weight": 28.09999999962203
+      },
+      {
+        "word": "rich",
+        "weight": 28.09999999962203
+      },
+      {
+        "word": "flavor",
+        "weight": 28.09999999962203
+      },
+      {
+        "word": "dinners",
+        "weight": 28.09999999962203
+      },
+      {
+        "word": "according",
+        "weight": 28.09999999962203
+      },
+      {
+        "word": "good",
+        "weight": 28.099974654148475
+      }
+    ]
+  },
+  {
+    "topic": 7,
+    "keywords": [
+      {
+        "word": "official",
+        "weight": 30.27030920282748
+      },
+      {
+        "word": "details",
+        "weight": 30.2703092028269
+      },
+      {
+        "word": "confirmation",
+        "weight": 30.27030920282597
+      },
+      {
+        "word": "design",
+        "weight": 30.099992999065734
+      },
+      {
+        "word": "published",
+        "weight": 29.89883287408243
+      },
+      {
+        "word": "like",
+        "weight": 22.100063343104864
+      },
+      {
+        "word": "positive",
+        "weight": 18.63898675849949
+      },
+      {
+        "word": "strong",
+        "weight": 16.099999096161156
+      },
+      {
+        "word": "mention",
+        "weight": 16.09999541615708
+      },
+      {
+        "word": "ending",
+        "weight": 16.09999541615708
+      }
+    ]
+  },
+  {
+    "topic": 8,
+    "keywords": [
+      {
+        "word": "works",
+        "weight": 26.099995978303852
+      },
+      {
+        "word": "value",
+        "weight": 22.263510776302507
+      },
+      {
+        "word": "highly",
+        "weight": 22.263510776302507
+      },
+      {
+        "word": "rate",
+        "weight": 22.263510776302507
+      },
+      {
+        "word": "improve",
+        "weight": 15.10011411471941
+      },
+      {
+        "word": "helps",
+        "weight": 15.1000360451884
+      },
+      {
+        "word": "progress",
+        "weight": 15.100028993329975
+      },
+      {
+        "word": "technique",
+        "weight": 15.09999673194864
+      },
+      {
+        "word": "track",
+        "weight": 15.09999673194864
+      },
+      {
+        "word": "portable",
+        "weight": 15.09999673194864
+      }
+    ]
+  },
+  {
+    "topic": 9,
+    "keywords": [
+      {
+        "word": "rate",
+        "weight": 54.40125059220961
+      },
+      {
+        "word": "value",
+        "weight": 54.40125059220961
+      },
+      {
+        "word": "highly",
+        "weight": 54.40125059220961
+      },
+      {
+        "word": "clear",
+        "weight": 35.099998354528175
+      },
+      {
+        "word": "sound",
+        "weight": 22.100043171365876
+      },
+      {
+        "word": "setup",
+        "weight": 22.09999999941246
+      },
+      {
+        "word": "simple",
+        "weight": 22.09999999941246
+      },
+      {
+        "word": "travel",
+        "weight": 21.100035077199223
+      },
+      {
+        "word": "charger",
+        "weight": 20.099833606334325
+      },
+      {
+        "word": "book",
+        "weight": 17.099992469322206
+      }
+    ]
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "topic": 0,
+    "keywords": [
+      {
+        "word": "tense",
+        "weight": 9.124964530734461
+      },
+      {
+        "word": "ended",
+        "weight": 9.124964530734461
+      },
+      {
+        "word": "draw",
+        "weight": 9.124964530734461
+      },
+      {
+        "word": "yellow",
+        "weight": 9.124964530734461
+      },
+      {
+        "word": "issued",
+        "weight": 9.124964530734461
+      },
+      {
+        "word": "derby",
+        "weight": 9.124964530734461
+      },
+      {
+        "word": "cards",
+        "weight": 9.124964530734461
+      },
+      {
+        "word": "referee",
+        "weight": 9.124964530734461
+      },
+      {
+        "word": "injuries",
+        "weight": 8.12488346785727
+      },
+      {
+        "word": "experts",
+        "weight": 7.361643066562369
+      }
+    ]
+  },
+  {
+    "topic": 1,
+    "keywords": [
+      {
+        "word": "computing",
+        "weight": 19.124861476617863
+      },
+      {
+        "word": "centers",
+        "weight": 13.1249627628781
+      },
+      {
+        "word": "apps",
+        "weight": 13.124931081331432
+      },
+      {
+        "word": "responsive",
+        "weight": 13.124931081331432
+      },
+      {
+        "word": "make",
+        "weight": 13.124931081331432
+      },
+      {
+        "word": "cloud",
+        "weight": 13.124931081331432
+      },
+      {
+        "word": "mobile",
+        "weight": 13.124931081331432
+      },
+      {
+        "word": "market",
+        "weight": 13.12482606463196
+      },
+      {
+        "word": "researchers",
+        "weight": 12.107814380745493
+      },
+      {
+        "word": "speed",
+        "weight": 12.107814380745493
+      }
+    ]
+  },
+  {
+    "topic": 2,
+    "keywords": [
+      {
+        "word": "young",
+        "weight": 19.124856001508793
+      },
+      {
+        "word": "match",
+        "weight": 11.133936880807898
+      },
+      {
+        "word": "man",
+        "weight": 11.124829258876611
+      },
+      {
+        "word": "player",
+        "weight": 11.124829258876611
+      },
+      {
+        "word": "game",
+        "weight": 11.124829258876611
+      },
+      {
+        "word": "scored",
+        "weight": 11.124829258876611
+      },
+      {
+        "word": "twice",
+        "weight": 11.124829258876611
+      },
+      {
+        "word": "named",
+        "weight": 11.124829258876611
+      },
+      {
+        "word": "yesterday",
+        "weight": 11.124829258876611
+      },
+      {
+        "word": "local",
+        "weight": 9.616162537147215
+      }
+    ]
+  },
+  {
+    "topic": 3,
+    "keywords": [
+      {
+        "word": "outdoor",
+        "weight": 13.124834570853716
+      },
+      {
+        "word": "prepared",
+        "weight": 13.124834570853716
+      },
+      {
+        "word": "pieces",
+        "weight": 13.124834570853716
+      },
+      {
+        "word": "concert",
+        "weight": 13.124834570853716
+      },
+      {
+        "word": "classical",
+        "weight": 13.124834570853716
+      },
+      {
+        "word": "featuring",
+        "weight": 13.124834570853716
+      },
+      {
+        "word": "modern",
+        "weight": 13.124834570853716
+      },
+      {
+        "word": "covers",
+        "weight": 13.124834570853716
+      },
+      {
+        "word": "musicians",
+        "weight": 13.124834570853716
+      },
+      {
+        "word": "housing",
+        "weight": 12.124916178194281
+      }
+    ]
+  },
+  {
+    "topic": 4,
+    "keywords": [
+      {
+        "word": "models",
+        "weight": 15.350321902012817
+      },
+      {
+        "word": "support",
+        "weight": 15.125141475258063
+      },
+      {
+        "word": "open",
+        "weight": 14.125304179736741
+      },
+      {
+        "word": "public",
+        "weight": 10.188732937720905
+      },
+      {
+        "word": "families",
+        "weight": 10.124934743393489
+      },
+      {
+        "word": "social",
+        "weight": 10.124934743393489
+      },
+      {
+        "word": "debated",
+        "weight": 10.124934743393489
+      },
+      {
+        "word": "lawmakers",
+        "weight": 10.124934743393489
+      },
+      {
+        "word": "low",
+        "weight": 10.124934743393489
+      },
+      {
+        "word": "income",
+        "weight": 10.124934743393489
+      }
+    ]
+  },
+  {
+    "topic": 5,
+    "keywords": [
+      {
+        "word": "improve",
+        "weight": 23.12488511416962
+      },
+      {
+        "word": "models",
+        "weight": 16.899495022766725
+      },
+      {
+        "word": "tracked",
+        "weight": 13.12492437496356
+      },
+      {
+        "word": "routes",
+        "weight": 13.12492437496356
+      },
+      {
+        "word": "biologists",
+        "weight": 13.12492437496356
+      },
+      {
+        "word": "coastal",
+        "weight": 13.12492437496356
+      },
+      {
+        "word": "migration",
+        "weight": 13.12492437496356
+      },
+      {
+        "word": "birds",
+        "weight": 13.12492437496356
+      },
+      {
+        "word": "wetlands",
+        "weight": 13.12492437496356
+      },
+      {
+        "word": "areas",
+        "weight": 13.12492437496356
+      }
+    ]
+  },
+  {
+    "topic": 6,
+    "keywords": [
+      {
+        "word": "risk",
+        "weight": 10.12551901220066
+      },
+      {
+        "word": "meals",
+        "weight": 10.124970451794445
+      },
+      {
+        "word": "lower",
+        "weight": 10.124970451794445
+      },
+      {
+        "word": "doctors",
+        "weight": 10.124970451794445
+      },
+      {
+        "word": "disease",
+        "weight": 10.124970451794445
+      },
+      {
+        "word": "regular",
+        "weight": 10.124970451794445
+      },
+      {
+        "word": "balanced",
+        "weight": 10.124970451794445
+      },
+      {
+        "word": "heart",
+        "weight": 10.124970451794445
+      },
+      {
+        "word": "exercise",
+        "weight": 10.124970451794445
+      },
+      {
+        "word": "recommend",
+        "weight": 10.124970451794445
+      }
+    ]
+  },
+  {
+    "topic": 7,
+    "keywords": [
+      {
+        "word": "demand",
+        "weight": 12.125296940793246
+      },
+      {
+        "word": "rates",
+        "weight": 12.125285098545353
+      },
+      {
+        "word": "consumer",
+        "weight": 12.124959436501976
+      },
+      {
+        "word": "raised",
+        "weight": 12.124959436501976
+      },
+      {
+        "word": "banks",
+        "weight": 12.124959436501976
+      },
+      {
+        "word": "credit",
+        "weight": 12.124959436501976
+      },
+      {
+        "word": "lending",
+        "weight": 12.124959436501976
+      },
+      {
+        "word": "mortgages",
+        "weight": 12.124959436501976
+      },
+      {
+        "word": "cool",
+        "weight": 12.124959436501976
+      },
+      {
+        "word": "tight",
+        "weight": 11.743447858043545
+      }
+    ]
+  }
+]
