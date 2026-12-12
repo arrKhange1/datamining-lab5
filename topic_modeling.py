@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from gensim import corpora
-from gensim.models import CoherenceModel, LdaModel
+from gensim.models import CoherenceModel
 from sklearn.decomposition import NMF, LatentDirichletAllocation
 from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 
@@ -128,31 +128,41 @@ def fit_lda_sklearn(texts, n_topics, n_features=1000):
 
 
 def build_gensim_corpus(raw_texts):
-    """Корпус для gensim (нужен для coherence)."""
+    """Токены + словарь gensim — только чтобы посчитать coherence."""
     tokenized = [tokenize(t) for t in raw_texts]
     tokenized = [t for t in tokenized if t]
     dictionary = corpora.Dictionary(tokenized)
     dictionary.filter_extremes(no_below=2, no_above=0.9)
-    corpus = [dictionary.doc2bow(t) for t in tokenized]
-    return tokenized, dictionary, corpus
+    return tokenized, dictionary
 
 
-def coherence_for_k(raw_texts, k, passes=8):
-    """Считаем c_v coherence для заданного K."""
-    tokenized, dictionary, corpus = build_gensim_corpus(raw_texts)
-    if len(dictionary) < 5:
+def topic_words_from_model(model, feature_names, n_top_words=10):
+    """Топ-слова каждой темы той же модели, что рисуем на графике."""
+    topics = []
+    for topic in model.components_:
+        top_idx = topic.argsort()[: -n_top_words - 1 : -1]
+        topics.append([feature_names[i] for i in top_idx])
+    return topics
+
+
+def coherence_for_topic_words(raw_texts, topic_words):
+    """
+    c_v coherence по конкретным темам (списки слов).
+    Оцениваем именно показанные sklearn-темы, а не отдельную gensim-LDA.
+    """
+    tokenized, dictionary = build_gensim_corpus(raw_texts)
+    if len(dictionary) < 5 or not topic_words:
         return 0.0
-    lda = LdaModel(
-        corpus=corpus,
-        id2word=dictionary,
-        num_topics=k,
-        random_state=42,
-        passes=passes,
-        alpha="auto",
-    )
-    # processes=1 — иначе на macOS иногда падает из‑за spawn
+    # оставляем только слова, которые есть в словаре coherence
+    filtered = []
+    for words in topic_words:
+        keep = [w for w in words if w in dictionary.token2id]
+        if keep:
+            filtered.append(keep)
+    if not filtered:
+        return 0.0
     cm = CoherenceModel(
-        model=lda,
+        topics=filtered,
         texts=tokenized,
         dictionary=dictionary,
         coherence="c_v",
@@ -161,13 +171,42 @@ def coherence_for_k(raw_texts, k, passes=8):
     return float(cm.get_coherence())
 
 
-def pick_topics_auto(raw_texts, k_min=3, k_max=20, out_prefix=None):
-    """Подбор K по coherence в диапазоне 3..20."""
+def coherence_for_sklearn_model(raw_texts, model, feature_names, n_top_words=10):
+    """Coherence для уже обученной sklearn LDA/NMF."""
+    topic_words = topic_words_from_model(model, feature_names, n_top_words)
+    return coherence_for_topic_words(raw_texts, topic_words)
+
+
+def fit_for_method(method, clean_texts, n_topics):
+    """Обучаем тот же метод, что потом пойдёт в визуализацию."""
+    if method == "nmf":
+        return fit_nmf(clean_texts, n_topics)
+    if method == "lda":
+        return fit_lda_sklearn(clean_texts, n_topics)
+    raise ValueError(method)
+
+
+def coherence_for_k(raw_texts, clean_texts, k, method="lda", n_top_words=10):
+    """Считаем coherence для K: учим sklearn-модель и оцениваем её топ-слова."""
+    model, names, _W, _vec = fit_for_method(method, clean_texts, k)
+    return coherence_for_sklearn_model(raw_texts, model, names, n_top_words)
+
+
+def pick_topics_auto(
+    raw_texts,
+    clean_texts,
+    method="lda",
+    k_min=3,
+    k_max=20,
+    out_prefix=None,
+    n_top_words=10,
+):
+    """Подбор K по coherence в диапазоне 3..20 для выбранного метода."""
     scores = []
     ks = list(range(k_min, k_max + 1))
-    print(f"подбираю число тем от {k_min} до {k_max}...")
+    print(f"подбираю число тем от {k_min} до {k_max} ({method})...")
     for k in ks:
-        score = coherence_for_k(raw_texts, k)
+        score = coherence_for_k(raw_texts, clean_texts, k, method=method, n_top_words=n_top_words)
         scores.append(score)
         print(f"  K={k}: coherence={score:.4f}")
 
@@ -191,7 +230,7 @@ def pick_topics_auto(raw_texts, k_min=3, k_max=20, out_prefix=None):
         ax.axvline(best_k, color="red", linestyle="--", label=f"best K={best_k}")
         ax.set_xlabel("K (число тем)")
         ax.set_ylabel("coherence (c_v)")
-        ax.set_title("Подбор числа тем по coherence")
+        ax.set_title(f"Подбор числа тем по coherence ({method})")
         ax.legend()
         ax.grid(True, alpha=0.3)
         path = f"{out_prefix}_coherence.png"
@@ -218,14 +257,8 @@ def maybe_wordclouds(keywords, out_prefix, method):
 
 def run_method(method, raw_texts, clean_texts, n_topics, out_prefix, n_top_words=10):
     """Запуск одного метода и сохранение результатов."""
-    if method == "nmf":
-        model, names, W, _ = fit_nmf(clean_texts, n_topics)
-        title = f"NMF topics (K={n_topics})"
-    elif method == "lda":
-        model, names, W, _ = fit_lda_sklearn(clean_texts, n_topics)
-        title = f"LDA topics (K={n_topics})"
-    else:
-        raise ValueError(method)
+    model, names, W, _ = fit_for_method(method, clean_texts, n_topics)
+    title = f"{method.upper()} topics (K={n_topics})"
 
     keywords = topics_to_keywords(model, names, n_top_words)
     plot_top_words(
@@ -244,10 +277,19 @@ def run_method(method, raw_texts, clean_texts, n_topics, out_prefix, n_top_words
     with open(f"{out_prefix}_{method}_keywords.json", "w", encoding="utf-8") as f:
         json.dump(keywords, f, ensure_ascii=False, indent=2)
 
-    # coherence для выбранного K (через gensim LDA — общая метрика сравнения)
-    coh = coherence_for_k(raw_texts, n_topics)
+    # coherence именно по топ-словам этой sklearn-модели
+    coh = coherence_for_sklearn_model(raw_texts, model, names, n_top_words)
     with open(f"{out_prefix}_{method}_coherence.json", "w", encoding="utf-8") as f:
-        json.dump({"method": method, "topics": n_topics, "coherence_c_v": coh}, f, indent=2)
+        json.dump(
+            {
+                "method": method,
+                "topics": n_topics,
+                "coherence_c_v": coh,
+                "coherence_source": "sklearn topic top-words via gensim CoherenceModel",
+            },
+            f,
+            indent=2,
+        )
 
     maybe_wordclouds(keywords, out_prefix, method)
     print(f"{method}: K={n_topics}, coherence≈{coh:.4f}")
@@ -285,17 +327,26 @@ def main():
     clean_texts = [p[1] for p in paired]
     print(f"датасет={args.dataset}, документов={len(clean_texts)}")
 
-    topics_arg = parse_topics(args.topics)
-    if topics_arg == "auto":
-        n_topics, _ = pick_topics_auto(raw_texts, out_prefix=out_prefix)
-    else:
-        n_topics = topics_arg
-
     methods = []
     if args.method == "both" or args.compare:
         methods = ["lda", "nmf"]
     else:
         methods = [args.method]
+
+    topics_arg = parse_topics(args.topics)
+    if topics_arg == "auto":
+        # для auto берём тот метод, который реально будет визуализироваться;
+        # если both/compare — подбираем по LDA (как в классической схеме задания)
+        auto_method = "lda" if len(methods) > 1 else methods[0]
+        n_topics, _ = pick_topics_auto(
+            raw_texts,
+            clean_texts,
+            method=auto_method,
+            out_prefix=out_prefix,
+            n_top_words=args.top_words,
+        )
+    else:
+        n_topics = topics_arg
 
     results = []
     for m in methods:

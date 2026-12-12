@@ -153,9 +153,9 @@ output/               — графики и таблицы после запус
 
 - Подготовлены 2 корпуса из реальных источников: `news` — **876** уникальных документов (RSS BBC/NPR/Guardian/CNN/NYT), `products` — **250** уникальных описаний (DummyJSON + books.toscrape.com).
 - Реализованы оба метода из задания: **LDA** (на `CountVectorizer`) и **NMF** (на `TfidfVectorizer`).
-- Для новостей при запуске `--dataset news --method lda --topics 8` получен coherence: **0.3400**.
-- Для товаров при запуске `--dataset products --method nmf --topics 10` получен coherence: **0.4253**.
-- В режиме автоподбора (`--topics auto`) coherence считается по 3..20, а рабочий K выбирается как лучший среди 5..12; для новостей выбран **K=9** с coherence **0.3642**.
+- Для новостей при запуске `--dataset news --method lda --topics 8` получен coherence: **0.4169**.
+- Для товаров при запуске `--dataset products --method nmf --topics 10` получен coherence: **0.6294**.
+- В режиме автоподбора (`--topics auto`) coherence считается по 3..20, а рабочий K выбирается как лучший среди 5..12.
 - Сохранены артефакты анализа: `*_top_words.png`, `*_doc_topics.csv`, `*_keywords.json`, `*_coherence.json`, а также график подбора `*_coherence.png`.
 
 По кластеризации городов:
