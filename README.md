@@ -50,7 +50,7 @@ pip install -r requirements.txt
 |------|------------|--------|
 | `data/news.json` | 876 новостей (title/summary/text/url/source) | публичные RSS: BBC, NPR, Guardian, CNN, NYT |
 | `data/products.json` | 250 товаров (description + review) | DummyJSON products API + books.toscrape.com |
-| `data/city_dishes.json` | города × блюда, упоминания и нормализованные частоты | корпус для примера 2 |
+| `data/city_dishes.json` | города × блюда, упоминания и нормализованные частоты | Wikipedia + Wikivoyage + кулинарные RSS |
 | `data/sources_meta.json` | метаданные сбора | пишет `collect_data.py` |
 
 Пересобрать новости и товары:
@@ -59,9 +59,10 @@ pip install -r requirements.txt
 python collect_data.py
 ```
 
-Посмотреть сводку по блюдам:
+Собрать блюда по городам (wiki + wikivoyage + RSS) и посмотреть сводку:
 
 ```bash
+python collect_dishes.py --collect
 python collect_dishes.py
 ```
 
@@ -117,21 +118,40 @@ python topic_modeling.py --dataset mixed --method both --topics 10 --compare --o
 python city_clustering.py --k auto --output city_clusters
 ```
 
-Или с фиксированным k:
+Или с фиксированным k (картинки для сравнения k=2 и k=3):
 
 ```bash
-python city_clustering.py --k 3 --output city_clusters
+python city_clustering.py --k 2 --output city_clusters_k2
+python city_clustering.py --k 3 --output city_clusters_k3
 ```
 
 Города: Пермь, Кунгур, Казань, Уфа, Москва, СПб, Петрозаводск, Новосибирск, Хабаровск.
 
 Вектор города — нормализованная частотность блюд (сколько сайтов города упоминают блюдо / сколько сайтов всего). Дальше три метода кластеризации и проверка: города одной кухни должны оказаться рядом (например Казань+Уфа, Пермь+Кунгур).
 
-Результаты:
+### Сравнение k=2 и k=3 (KMeans)
 
-- `city_clusters_labels.csv` — метки кластеров
-- `city_clusters_profiles.json` — топ-блюда кластеров
-- `city_clusters_*.png` — тепловая карта и разбиения
+**k=2** — Казань+Уфа | остальные:
+
+![KMeans k=2](output/city_clusters_k2_kmeans.png)
+
+**k=3** — Казань+Уфа | Новосибирск+Хабаровск | Пермь, Кунгур, Москва, СПб, Петрозаводск:
+
+![KMeans k=3](output/city_clusters_k3_kmeans.png)
+
+Hierarchical / spectral:
+
+![Hierarchical k=2](output/city_clusters_k2_hier.png)
+![Hierarchical k=3](output/city_clusters_k3_hier.png)
+![Spectral k=2](output/city_clusters_k2_spectral.png)
+![Spectral k=3](output/city_clusters_k3_spectral.png)
+
+Выбор k и тепловая карта:
+
+![Выбор k](output/city_clusters_k3_k_choice.png)
+![Тепловая карта](output/city_clusters_k3_heatmap.png)
+
+Также: `city_clusters_k2_labels.csv`, `city_clusters_k3_labels.csv`, `city_clusters_k*_profiles.json`, `city_clusters_k*_agreement.json`.
 
 ## Структура проекта
 
@@ -140,7 +160,7 @@ collect_data.py       — сбор реальных новостей (RSS) и т
 preprocess.py         — очистка и токенизация
 topic_modeling.py     — Практика 3 (CLI)
 city_clustering.py    — Пример №2
-collect_dishes.py     — сводка / пересчёт частот по блюдам
+collect_dishes.py     — сбор блюд по городам (wiki/wikivoyage/RSS) + сводка
 data/                 — датасеты
 output/               — графики и таблицы после запуска
 ```
@@ -161,10 +181,12 @@ output/               — графики и таблицы после запус
 По кластеризации городов:
 
 - Использована матрица `город × блюдо` (9 городов, 24 блюда) с нормализованной частотностью упоминаний.
-- Запущены три метода: **k-means**, **иерархическая**, **спектральная** кластеризация.
-- По silhouette для `k=2..6` лучший результат получен при **k=3** (≈ **0.301**).
-- Содержательно выделяются стабильные группы:
-  - Казань + Уфа (татарский профиль),
-  - Пермь + Кунгур (+ Петрозаводск рядом по локальным блюдам),
-  - Москва + СПб (+ Новосибирск, Хабаровск) как более “городской” смешанный профиль.
-- Сформированы выходные файлы: `city_clusters_labels.csv`, `city_clusters_profiles.json`, `city_clusters_agreement.json`, `city_clusters_k_choice.png`, `city_clusters_heatmap.png`, `city_clusters_*.png`.
+- Запущены три метода: **k-means**, **иерархическая**, **спектральная** кластеризация; согласие методов считается через Adjusted Rand Index (устойчив к перестановке номеров кластеров).
+- Разбиения при **k=2** и **k=3** очень похожи: татарская пара сохраняется, при k=3 из большой группы дополнительно отделяются Новосибирск и Хабаровск. ARI между этими разбиениями ≈ **0.48**.
+  - **k=2** (silhouette ≈ **0.52**): Казань + Уфа | Пермь, Кунгур, Москва, СПб, Петрозаводск, Новосибирск, Хабаровск.
+  - **k=3** (silhouette ≈ **0.27**): Казань + Уфа | Новосибирск + Хабаровск | Пермь, Кунгур, Москва, СПб, Петрозаводск.
+- По silhouette компактнее **k=2**; **k=3** содержательнее (появляется сибирская пара), но кластеры менее чёткие. Пермь и Кунгур близки друг к другу, но по признакам не отделяются от «общего русского» профиля Москвы/СПб.
+
+![KMeans k=2](output/city_clusters_k2_kmeans.png)
+
+![KMeans k=3](output/city_clusters_k3_kmeans.png)

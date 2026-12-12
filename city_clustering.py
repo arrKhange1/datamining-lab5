@@ -13,7 +13,7 @@ import pandas as pd
 import seaborn as sns
 from sklearn.cluster import AgglomerativeClustering, KMeans, SpectralClustering
 from sklearn.decomposition import PCA
-from sklearn.metrics import silhouette_score
+from sklearn.metrics import adjusted_rand_score, silhouette_score
 from sklearn.preprocessing import normalize
 
 DATA_PATH = Path("data/city_dishes.json")
@@ -177,13 +177,14 @@ def main():
     with open(f"{out_prefix}_profiles.json", "w", encoding="utf-8") as f:
         json.dump({"k": k, "clusters": profiles}, f, ensure_ascii=False, indent=2)
 
-    # насколько методы согласны между собой
+    # согласие методов: ARI (устойчив к перестановке номеров кластеров).
+    # Доля (label_a == label_b) здесь нельзя: у KMeans/hier/spectral нумерация произвольная.
     agree = {
-        "kmeans_vs_hier": float((km == hier).mean()),
-        "kmeans_vs_spectral": float((km == spec).mean()),
-        "hier_vs_spectral": float((hier == spec).mean()),
+        "metric": "adjusted_rand_index",
+        "kmeans_vs_hier": float(adjusted_rand_score(km, hier)),
+        "kmeans_vs_spectral": float(adjusted_rand_score(km, spec)),
+        "hier_vs_spectral": float(adjusted_rand_score(hier, spec)),
     }
-    # метки могут отличаться перестановкой — лучше смотреть на содержательные профили
     with open(f"{out_prefix}_agreement.json", "w", encoding="utf-8") as f:
         json.dump(agree, f, indent=2)
 
