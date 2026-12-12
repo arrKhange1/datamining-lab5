@@ -1,0 +1,6 @@
+{
+  "metric": "adjusted_rand_index",
+  "kmeans_vs_hier": 1.0,
+  "kmeans_vs_spectral": 1.0,
+  "hier_vs_spectral": 1.0
+}
