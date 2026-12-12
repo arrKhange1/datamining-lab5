@@ -2,11 +2,11 @@
   {
     "method": "lda",
     "topics": 10,
-    "coherence": 0.3544768414607754
+    "coherence": 0.3667473877034438
   },
   {
     "method": "nmf",
     "topics": 10,
-    "coherence": 0.3544768414607754
+    "coherence": 0.3667473877034438
   }
 ]

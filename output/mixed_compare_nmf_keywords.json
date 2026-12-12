@@ -3,44 +3,44 @@
     "topic": 0,
     "keywords": [
       {
-        "word": "reinforced",
-        "weight": 1.6492596028687372
+        "word": "highly",
+        "weight": 1.4300483138290763
       },
       {
-        "word": "seams",
-        "weight": 1.6492596028687372
+        "word": "impressed",
+        "weight": 0.832095327003201
       },
       {
-        "word": "notes",
-        "weight": 1.6492596028687372
+        "word": "recommended",
+        "weight": 0.8221534215188049
       },
       {
-        "word": "feedback",
-        "weight": 1.6492596028687372
+        "word": "versatile",
+        "weight": 0.7462675943257444
       },
       {
-        "word": "price",
-        "weight": 1.6492596028687372
+        "word": "various",
+        "weight": 0.6577404532273403
       },
       {
-        "word": "cut",
-        "weight": 1.6492596028687372
+        "word": "black",
+        "weight": 0.6431227837314929
       },
       {
-        "word": "classic",
-        "weight": 1.5943446995204105
+        "word": "purchase",
+        "weight": 0.6387709943334499
       },
       {
-        "word": "modern",
-        "weight": 1.4256109684153992
+        "word": "kitchen",
+        "weight": 0.5619276264154824
       },
       {
-        "word": "good",
-        "weight": 1.3923926601276582
+        "word": "happy",
+        "weight": 0.519520065589483
       },
       {
-        "word": "quality",
-        "weight": 1.3272218314343345
+        "word": "shipping",
+        "weight": 0.5142824241679236
       }
     ]
   },
@@ -48,44 +48,44 @@
     "topic": 1,
     "keywords": [
       {
-        "word": "published",
-        "weight": 0.691306477774681
+        "word": "year",
+        "weight": 0.6583981172412722
       },
       {
-        "word": "confirmation",
-        "weight": 0.6573735909206162
+        "word": "world",
+        "weight": 0.5692881121551002
       },
       {
-        "word": "official",
-        "weight": 0.6573735909206162
+        "word": "continue",
+        "weight": 0.46474959229682367
       },
       {
-        "word": "details",
-        "weight": 0.6573735909206162
+        "word": "reading",
+        "weight": 0.46427454450436806
       },
       {
-        "word": "models",
-        "weight": 0.21695740353403128
+        "word": "time",
+        "weight": 0.388452022799367
       },
       {
-        "word": "public",
-        "weight": 0.19099096327086315
+        "word": "life",
+        "weight": 0.32179547731979957
       },
       {
-        "word": "researchers",
-        "weight": 0.1878251273571515
+        "word": "best",
+        "weight": 0.317395471979324
       },
       {
-        "word": "speed",
-        "weight": 0.1878251273571515
+        "word": "old",
+        "weight": 0.30928108471689464
       },
       {
-        "word": "open",
-        "weight": 0.17405882928820174
+        "word": "like",
+        "weight": 0.29755083261244225
       },
       {
-        "word": "rates",
-        "weight": 0.1716327664180403
+        "word": "people",
+        "weight": 0.28560888234527526
       }
     ]
   },
@@ -93,44 +93,44 @@
     "topic": 2,
     "keywords": [
       {
-        "word": "family",
-        "weight": 0.7444417607865819
+        "word": "minister",
+        "weight": 0.6799613930131062
       },
       {
-        "word": "flavor",
-        "weight": 0.7444417607865819
+        "word": "eisenkot",
+        "weight": 0.6277534499317085
       },
       {
-        "word": "according",
-        "weight": 0.7444417607865819
+        "word": "government",
+        "weight": 0.5838557543834656
       },
       {
-        "word": "assorted",
-        "weight": 0.7444417607865819
+        "word": "netanyahu",
+        "weight": 0.5742361580066411
       },
       {
-        "word": "dinners",
-        "weight": 0.7444417607865819
+        "word": "israel",
+        "weight": 0.5642469231276617
       },
       {
-        "word": "rich",
-        "weight": 0.7444417607865819
+        "word": "prime",
+        "weight": 0.563970759770769
       },
       {
-        "word": "storage",
-        "weight": 0.7310970048092396
+        "word": "gadi",
+        "weight": 0.3721416528264954
       },
       {
-        "word": "easy",
-        "weight": 0.6935897248204376
+        "word": "israeli",
+        "weight": 0.28377854485254933
       },
       {
-        "word": "set",
-        "weight": 0.6737794180310974
+        "word": "benjamin",
+        "weight": 0.2677898660086333
       },
       {
-        "word": "mix",
-        "weight": 0.6516891224579577
+        "word": "right",
+        "weight": 0.23947533123530812
       }
     ]
   },
@@ -138,44 +138,44 @@
     "topic": 3,
     "keywords": [
       {
-        "word": "diagrams",
-        "weight": 0.5131772835095421
+        "word": "huang",
+        "weight": 0.8637552988536975
       },
       {
-        "word": "covering",
-        "weight": 0.5131772835095421
+        "word": "nvidia",
+        "weight": 0.7987674580911687
       },
       {
-        "word": "basics",
-        "weight": 0.5131772835095421
+        "word": "jensen",
+        "weight": 0.5350348671486721
       },
       {
-        "word": "helpful",
-        "weight": 0.5131772835095421
+        "word": "security",
+        "weight": 0.35223735363125613
       },
       {
-        "word": "included",
-        "weight": 0.5131772835095421
+        "word": "china",
+        "weight": 0.313094169123411
       },
       {
-        "word": "book",
-        "weight": 0.5131772835095421
+        "word": "company",
+        "weight": 0.30473946222989273
       },
       {
-        "word": "reference",
-        "weight": 0.5131772835095421
+        "word": "lawmakers",
+        "weight": 0.27384420070016147
       },
       {
-        "word": "beginners",
-        "weight": 0.4863734441499337
+        "word": "ceo",
+        "weight": 0.2543717703907308
       },
       {
-        "word": "students",
-        "weight": 0.4863047174468255
+        "word": "chip",
+        "weight": 0.2360354944214102
       },
       {
-        "word": "learning",
-        "weight": 0.4087296935632258
+        "word": "scandal",
+        "weight": 0.23087688536227952
       }
     ]
   },
@@ -183,44 +183,44 @@
     "topic": 4,
     "keywords": [
       {
-        "word": "updates",
-        "weight": 0.783862391222126
+        "word": "great",
+        "weight": 0.7813965994428657
       },
       {
-        "word": "control",
-        "weight": 0.783862391222126
+        "word": "product",
+        "weight": 0.6159466695788153
       },
       {
-        "word": "interface",
-        "weight": 0.783862391222126
+        "word": "quality",
+        "weight": 0.6095735553629591
       },
       {
-        "word": "automatic",
-        "weight": 0.783862391222126
+        "word": "money",
+        "weight": 0.4669085149462223
       },
       {
-        "word": "praise",
-        "weight": 0.783862391222126
+        "word": "value",
+        "weight": 0.42899278470170227
       },
       {
-        "word": "reliable",
-        "weight": 0.783862391222126
+        "word": "excellent",
+        "weight": 0.3838807661830731
       },
       {
-        "word": "smart",
-        "weight": 0.783862391222126
+        "word": "buy",
+        "weight": 0.22490426029972319
       },
       {
-        "word": "connection",
-        "weight": 0.728687718429575
+        "word": "awesome",
+        "weight": 0.21621608249951085
       },
       {
-        "word": "app",
-        "weight": 0.67326393602604
+        "word": "poor",
+        "weight": 0.17951542664881479
       },
       {
-        "word": "charger",
-        "weight": 0.6006730229826897
+        "word": "stylish",
+        "weight": 0.15817468406448795
       }
     ]
   },
@@ -228,44 +228,44 @@
     "topic": 5,
     "keywords": [
       {
-        "word": "clear",
-        "weight": 1.0583765049310299
+        "word": "iphone",
+        "weight": 0.7505588396593961
       },
       {
-        "word": "simple",
-        "weight": 1.014736290311722
+        "word": "apple",
+        "weight": 0.649256299046266
       },
       {
-        "word": "setup",
-        "weight": 1.014736290311722
+        "word": "pro",
+        "weight": 0.5401760895997366
       },
       {
-        "word": "sound",
-        "weight": 0.961931561064516
+        "word": "camera",
+        "weight": 0.33539798429292134
       },
       {
-        "word": "travel",
-        "weight": 0.6032137381211106
+        "word": "display",
+        "weight": 0.3224972426504755
       },
       {
-        "word": "noise",
-        "weight": 0.507368145155861
+        "word": "smartphone",
+        "weight": 0.27577240906818
       },
       {
-        "word": "office",
-        "weight": 0.507368145155861
+        "word": "high",
+        "weight": 0.261240293267658
       },
       {
-        "word": "canceling",
-        "weight": 0.507368145155861
+        "word": "performance",
+        "weight": 0.2554867013658786
       },
       {
-        "word": "work",
-        "weight": 0.507368145155861
+        "word": "features",
+        "weight": 0.2258438446754195
       },
       {
-        "word": "battery",
-        "weight": 0.4828611459688552
+        "word": "buy",
+        "weight": 0.17997051442523235
       }
     ]
   },
@@ -273,44 +273,44 @@
     "topic": 6,
     "keywords": [
       {
-        "word": "resistance",
-        "weight": 0.7441493305984328
+        "word": "bbc",
+        "weight": 1.3194637183322535
       },
       {
-        "word": "bands",
-        "weight": 0.7441493305984328
+        "word": "inside",
+        "weight": 0.5700101858315689
       },
       {
-        "word": "dumbbells",
-        "weight": 0.47039017902494784
+        "word": "science",
+        "weight": 0.4384735346768948
       },
       {
-        "word": "highly",
-        "weight": 0.45918538256334157
+        "word": "space",
+        "weight": 0.2598654409780589
       },
       {
-        "word": "value",
-        "weight": 0.45918538256334157
+        "word": "years",
+        "weight": 0.2272476288584853
       },
       {
-        "word": "rate",
-        "weight": 0.45918538256334157
+        "word": "funding",
+        "weight": 0.22131145727692966
       },
       {
-        "word": "lasts",
-        "weight": 0.44445938925194045
+        "word": "correspondent",
+        "weight": 0.17987308925386017
       },
       {
-        "word": "weather",
-        "weight": 0.44445938925194045
+        "word": "union",
+        "weight": 0.17834550903910748
       },
       {
-        "word": "wet",
-        "weight": 0.44445938925194045
+        "word": "health",
+        "weight": 0.16939416087386341
       },
       {
-        "word": "rough",
-        "weight": 0.44445938925194045
+        "word": "real",
+        "weight": 0.1543982473833633
       }
     ]
   },
@@ -318,44 +318,44 @@
     "topic": 7,
     "keywords": [
       {
-        "word": "buyers",
-        "weight": 0.573227219214059
+        "word": "trump",
+        "weight": 1.2391955582366103
       },
       {
-        "word": "like",
-        "weight": 0.5284902819070196
+        "word": "president",
+        "weight": 0.531954031473912
       },
       {
-        "word": "mug",
-        "weight": 0.435023147255965
+        "word": "oil",
+        "weight": 0.26268967313354186
       },
       {
-        "word": "kitchen",
-        "weight": 0.39282724537222424
+        "word": "details",
+        "weight": 0.19686851487080867
       },
       {
-        "word": "multifunction",
-        "weight": 0.39282724537222424
+        "word": "administration",
+        "weight": 0.1960657733936699
       },
       {
-        "word": "build",
-        "weight": 0.39282724537222424
+        "word": "rates",
+        "weight": 0.1940264866709844
       },
       {
-        "word": "living",
-        "weight": 0.39282724537222424
+        "word": "read",
+        "weight": 0.1823660009370926
       },
       {
-        "word": "room",
-        "weight": 0.39282724537222424
+        "word": "market",
+        "weight": 0.17704614359612156
       },
       {
-        "word": "suitable",
-        "weight": 0.39282724537222424
+        "word": "federal",
+        "weight": 0.16827093466303103
       },
       {
-        "word": "solid",
-        "weight": 0.39282724537222424
+        "word": "ukraine",
+        "weight": 0.13395111277764346
       }
     ]
   },
@@ -363,44 +363,44 @@
     "topic": 8,
     "keywords": [
       {
-        "word": "true",
-        "weight": 0.762989981572516
+        "word": "social",
+        "weight": 0.6275344859083378
       },
       {
-        "word": "size",
-        "weight": 0.762989981572516
+        "word": "media",
+        "weight": 0.6254454377055209
       },
       {
-        "word": "fits",
-        "weight": 0.762989981572516
+        "word": "ban",
+        "weight": 0.581108226513951
       },
       {
-        "word": "washes",
-        "weight": 0.762989981572516
+        "word": "under",
+        "weight": 0.45361348412654434
       },
       {
-        "word": "wear",
-        "weight": 0.381494990786258
+        "word": "16s",
+        "weight": 0.4201306615877065
       },
       {
-        "word": "soft",
-        "weight": 0.381494990786258
+        "word": "australia",
+        "weight": 0.29325976677088
       },
       {
-        "word": "cotton",
-        "weight": 0.381494990786258
+        "word": "government",
+        "weight": 0.24740016822752167
       },
       {
-        "word": "comfortable",
-        "weight": 0.35513584995557157
+        "word": "banned",
+        "weight": 0.22916239360180082
       },
       {
-        "word": "everyday",
-        "weight": 0.3361654871323922
+        "word": "tiktok",
+        "weight": 0.20855549187790098
       },
       {
-        "word": "shirt",
-        "weight": 0.33048630658369244
+        "word": "platforms",
+        "weight": 0.12343067618714595
       }
     ]
   },
@@ -408,44 +408,44 @@
     "topic": 9,
     "keywords": [
       {
-        "word": "durable",
-        "weight": 0.698967223622468
+        "word": "city",
+        "weight": 0.8146021312663575
       },
       {
-        "word": "space",
-        "weight": 0.6522206857664921
+        "word": "league",
+        "weight": 0.45802771981016754
       },
       {
-        "word": "saves",
-        "weight": 0.6522206857664921
+        "word": "manchester",
+        "weight": 0.43528966755518206
       },
       {
-        "word": "assembly",
-        "weight": 0.6522206857664921
+        "word": "man",
+        "weight": 0.3183255428317448
       },
       {
-        "word": "apartments",
-        "weight": 0.6522206857664921
+        "word": "women",
+        "weight": 0.28694663366816314
       },
       {
-        "word": "straightforward",
-        "weight": 0.6522206857664921
+        "word": "club",
+        "weight": 0.28564992659897176
       },
       {
-        "word": "small",
-        "weight": 0.6254378903032207
+        "word": "premier",
+        "weight": 0.24911945423604046
       },
       {
-        "word": "stable",
-        "weight": 0.5982833413686717
+        "word": "chelsea",
+        "weight": 0.2484768286503537
       },
       {
-        "word": "box",
-        "weight": 0.5964796489422445
+        "word": "football",
+        "weight": 0.23408022585941612
       },
       {
-        "word": "storage",
-        "weight": 0.4513026943472732
+        "word": "financial",
+        "weight": 0.22059107962725366
       }
     ]
   }

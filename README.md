@@ -15,23 +15,49 @@
    - выбор k по silhouette / методу локтя
    - тепловая карта и PCA-графики
 
-Датасеты в формате прошлой практики (новости и товары), но расширены до 200+ документов, чтобы темы нормально находились.
+Датасеты собраны из **реальных источников** (RSS и публичные каталоги/API), формат полей совместим с практикой 2.
 
 ## Установка
+
+Нужен **Python 3** (лучше **3.9–3.12**).  
+На слишком новых версиях (например **3.15**) `gensim` часто не ставится: нет готовых колёс, сборка из исходников падает.
+
+Проверка версии:
+
+```bash
+python3 --version
+```
+
+Если `python3` указывает на 3.15, создай venv явно через системный 3.9/3.11/3.12, например:
+
+```bash
+/usr/bin/python3 -m venv .venv
+```
+
+Обычная установка:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
+python --version
+pip install -U pip
 pip install -r requirements.txt
 ```
 
 ## Данные
 
-| Файл | Что внутри |
-|------|------------|
-| `data/news.json` | 224 новости (текст + title/summary/source) |
-| `data/products.json` | 228 товаров (описание + отзыв) |
-| `data/city_dishes.json` | города × блюда, упоминания и нормализованные частоты |
+| Файл | Что внутри | Откуда |
+|------|------------|--------|
+| `data/news.json` | 876 новостей (title/summary/text/url/source) | публичные RSS: BBC, NPR, Guardian, CNN, NYT |
+| `data/products.json` | 250 товаров (description + review) | DummyJSON products API + books.toscrape.com |
+| `data/city_dishes.json` | города × блюда, упоминания и нормализованные частоты | корпус для примера 2 |
+| `data/sources_meta.json` | метаданные сбора | пишет `collect_data.py` |
+
+Пересобрать новости и товары:
+
+```bash
+python collect_data.py
+```
 
 Посмотреть сводку по блюдам:
 
@@ -50,13 +76,13 @@ python topic_modeling.py --dataset news --method lda --topics 8 --output news_to
 Товары, NMF, 10 тем:
 
 ```bash
-python topic_modeling.py --dataset products --method nmf --topics 15 --output product_categories
+python topic_modeling.py --dataset products --method nmf --topics 10 --output product_categories
 ```
 
 Подбор числа тем сам (coherence 3..20):
 
 ```bash
-python topic_modeling.py --dataset news --method lda --topics auto --output news_topics
+python topic_modeling.py --dataset news --method lda --topics auto --output news_auto
 ```
 
 Сравнение LDA и NMF на смешанном корпусе:
@@ -107,6 +133,7 @@ python city_clustering.py --k 3 --output city_clusters
 ## Структура проекта
 
 ```
+collect_data.py       — сбор реальных новостей (RSS) и товаров
 preprocess.py         — очистка и токенизация
 topic_modeling.py     — Практика 3 (CLI)
 city_clustering.py    — Пример №2
@@ -121,11 +148,11 @@ output/               — графики и таблицы после запус
 
 По тематическому моделированию:
 
-- Подготовлены 2 корпуса требуемого объёма: `news` — **224** документа, `products` — **228** документов.
+- Подготовлены 2 корпуса из реальных источников: `news` — **876** уникальных документов (RSS BBC/NPR/Guardian/CNN/NYT), `products` — **250** уникальных описаний (DummyJSON + books.toscrape.com).
 - Реализованы оба метода из задания: **LDA** (на `CountVectorizer`) и **NMF** (на `TfidfVectorizer`).
-- Для новостей при запуске `--dataset news --method lda --topics 8` получен coherence: **0.3864**.
-- Для товаров при запуске `--dataset products --method nmf --topics 10` получен coherence: **0.3923**.
-- В режиме автоподбора (`--topics auto`, диапазон 3..20, практический выбор 5..12) для новостей выбран **K=7** с coherence **0.4686**.
+- Для новостей при запуске `--dataset news --method lda --topics 8` получен coherence: **0.3400**.
+- Для товаров при запуске `--dataset products --method nmf --topics 10` получен coherence: **0.4253**.
+- В режиме автоподбора (`--topics auto`, диапазон 3..20, практический выбор 5..12) для новостей выбран **K=9** с coherence **0.3642**.
 - Сохранены артефакты анализа: `*_top_words.png`, `*_doc_topics.csv`, `*_keywords.json`, `*_coherence.json`, а также график подбора `*_coherence.png`.
 
 По кластеризации городов:

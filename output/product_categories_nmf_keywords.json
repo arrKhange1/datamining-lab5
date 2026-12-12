@@ -3,44 +3,44 @@
     "topic": 0,
     "keywords": [
       {
-        "word": "resistance",
-        "weight": 2.426250940066686
+        "word": "highly",
+        "weight": 1.1639443302553896
       },
       {
-        "word": "bands",
-        "weight": 2.426250940066686
+        "word": "kitchen",
+        "weight": 0.8406823677204401
       },
       {
-        "word": "dumbbells",
-        "weight": 1.5345614638708793
+        "word": "recommended",
+        "weight": 0.8245053981069423
       },
       {
-        "word": "yoga",
-        "weight": 1.4455784567596661
+        "word": "versatile",
+        "weight": 0.7825584138151004
       },
       {
-        "word": "mat",
-        "weight": 1.4455784567596661
+        "word": "impressed",
+        "weight": 0.6546402408552834
       },
       {
-        "word": "weather",
-        "weight": 1.42736094104719
+        "word": "various",
+        "weight": 0.584442636692794
       },
       {
-        "word": "wet",
-        "weight": 1.42736094104719
+        "word": "cooking",
+        "weight": 0.5342179777064449
       },
       {
-        "word": "rough",
-        "weight": 1.42736094104719
+        "word": "tool",
+        "weight": 0.5206198646849983
       },
       {
-        "word": "season",
-        "weight": 1.42736094104719
+        "word": "food",
+        "weight": 0.3485039064900945
       },
       {
-        "word": "built",
-        "weight": 1.42736094104719
+        "word": "product",
+        "weight": 0.3474252930016128
       }
     ]
   },
@@ -48,44 +48,44 @@
     "topic": 1,
     "keywords": [
       {
-        "word": "according",
-        "weight": 0.6786750029067968
+        "word": "smartphone",
+        "weight": 0.39503129743241727
       },
       {
-        "word": "assorted",
-        "weight": 0.6786750029067968
+        "word": "iphone",
+        "weight": 0.36731155387320263
       },
       {
-        "word": "flavor",
-        "weight": 0.6786750029067968
+        "word": "features",
+        "weight": 0.3577146246391974
       },
       {
-        "word": "rich",
-        "weight": 0.6786750029067968
+        "word": "camera",
+        "weight": 0.35639657758449933
       },
       {
-        "word": "dinners",
-        "weight": 0.6786750029067968
+        "word": "display",
+        "weight": 0.35122987290382024
       },
       {
-        "word": "family",
-        "weight": 0.6786750029067968
+        "word": "performance",
+        "weight": 0.34461304410848376
       },
       {
-        "word": "storage",
-        "weight": 0.6431463611934912
+        "word": "samsung",
+        "weight": 0.3302878873744718
       },
       {
-        "word": "set",
-        "weight": 0.6314583003493225
+        "word": "galaxy",
+        "weight": 0.3112876951313878
       },
       {
-        "word": "spice",
-        "weight": 0.6253585178605142
+        "word": "advanced",
+        "weight": 0.25109617688443436
       },
       {
-        "word": "mix",
-        "weight": 0.6253585178605142
+        "word": "technology",
+        "weight": 0.22297846146543004
       }
     ]
   },
@@ -93,44 +93,44 @@
     "topic": 2,
     "keywords": [
       {
-        "word": "reference",
-        "weight": 0.483979132140437
+        "word": "poetry",
+        "weight": 0.6253457559807301
       },
       {
-        "word": "helpful",
-        "weight": 0.483979132140437
+        "word": "collection",
+        "weight": 0.43824896617524534
+      },
+      {
+        "word": "shakespeare",
+        "weight": 0.4165189714597908
+      },
+      {
+        "word": "music",
+        "weight": 0.35248570636949556
       },
       {
         "word": "book",
-        "weight": 0.483979132140437
+        "weight": 0.3091862135608036
       },
       {
-        "word": "basics",
-        "weight": 0.483979132140437
+        "word": "american",
+        "weight": 0.24573985838911513
       },
       {
-        "word": "covering",
-        "weight": 0.483979132140437
+        "word": "years",
+        "weight": 0.2342713843518471
       },
       {
-        "word": "included",
-        "weight": 0.483979132140437
+        "word": "world",
+        "weight": 0.23388759047659724
       },
       {
-        "word": "students",
-        "weight": 0.483979132140437
+        "word": "poems",
+        "weight": 0.2324630879208384
       },
       {
-        "word": "diagrams",
-        "weight": 0.483979132140437
-      },
-      {
-        "word": "beginners",
-        "weight": 0.4491696584777663
-      },
-      {
-        "word": "machine",
-        "weight": 0.41609327511425137
+        "word": "history",
+        "weight": 0.21009869914780133
       }
     ]
   },
@@ -138,44 +138,44 @@
     "topic": 3,
     "keywords": [
       {
-        "word": "connection",
-        "weight": 0.9252355370684449
+        "word": "cricket",
+        "weight": 0.6763336206144214
       },
       {
-        "word": "control",
-        "weight": 0.9252355370684449
+        "word": "ball",
+        "weight": 0.5650810748631151
       },
       {
-        "word": "reliable",
-        "weight": 0.9252355370684449
+        "word": "baseball",
+        "weight": 0.4375402283358481
       },
       {
-        "word": "smart",
-        "weight": 0.9252355370684449
+        "word": "used",
+        "weight": 0.39508318827041944
       },
       {
-        "word": "updates",
-        "weight": 0.9252355370684449
+        "word": "sport",
+        "weight": 0.32082117793000986
       },
       {
-        "word": "automatic",
-        "weight": 0.9252355370684449
+        "word": "tennis",
+        "weight": 0.27330595149576636
       },
       {
-        "word": "praise",
-        "weight": 0.9252355370684449
+        "word": "designed",
+        "weight": 0.24749111332872484
       },
       {
-        "word": "interface",
-        "weight": 0.9252355370684449
+        "word": "football",
+        "weight": 0.23307576699308624
       },
       {
-        "word": "app",
-        "weight": 0.7726762884631656
+        "word": "standard",
+        "weight": 0.19348593895637783
       },
       {
-        "word": "charger",
-        "weight": 0.7356119333040951
+        "word": "game",
+        "weight": 0.1732722938251542
       }
     ]
   },
@@ -183,44 +183,44 @@
     "topic": 4,
     "keywords": [
       {
-        "word": "feedback",
-        "weight": 0.8431351305386109
+        "word": "family",
+        "weight": 0.3551882425626879
       },
       {
-        "word": "classic",
-        "weight": 0.8431351305386109
+        "word": "old",
+        "weight": 0.3025066676043518
       },
       {
-        "word": "reinforced",
-        "weight": 0.8431351305386109
+        "word": "love",
+        "weight": 0.2819532083472172
       },
       {
-        "word": "notes",
-        "weight": 0.8431351305386109
+        "word": "life",
+        "weight": 0.2615544369730607
       },
       {
-        "word": "cut",
-        "weight": 0.8431351305386109
+        "word": "year",
+        "weight": 0.2454863167650836
       },
       {
-        "word": "seams",
-        "weight": 0.8431351305386109
+        "word": "rating",
+        "weight": 0.21134511713230245
       },
       {
-        "word": "price",
-        "weight": 0.8431351305386109
+        "word": "category",
+        "weight": 0.21134511713230245
       },
       {
-        "word": "modern",
-        "weight": 0.7125783872610005
+        "word": "store",
+        "weight": 0.21134511713230245
       },
       {
-        "word": "good",
-        "weight": 0.6917399398281185
+        "word": "world",
+        "weight": 0.20897927626757137
       },
       {
-        "word": "quality",
-        "weight": 0.6763109547026691
+        "word": "girl",
+        "weight": 0.18390974038828284
       }
     ]
   },
@@ -228,44 +228,44 @@
     "topic": 5,
     "keywords": [
       {
-        "word": "room",
-        "weight": 0.5251023565937324
+        "word": "black",
+        "weight": 1.0433476228913812
       },
       {
-        "word": "build",
-        "weight": 0.5251023565937324
+        "word": "women",
+        "weight": 0.4026314070659847
       },
       {
-        "word": "living",
-        "weight": 0.5251023565937324
+        "word": "rolex",
+        "weight": 0.32644625681277767
       },
       {
-        "word": "report",
-        "weight": 0.5251023565937324
+        "word": "design",
+        "weight": 0.2638047832732063
       },
       {
-        "word": "multifunction",
-        "weight": 0.5251023565937324
+        "word": "glasses",
+        "weight": 0.20702005185607034
       },
       {
-        "word": "suitable",
-        "weight": 0.5251023565937324
+        "word": "sleek",
+        "weight": 0.19625627171984333
       },
       {
-        "word": "solid",
-        "weight": 0.5251023565937324
+        "word": "waste",
+        "weight": 0.19213470469865543
       },
       {
-        "word": "use",
-        "weight": 0.5251023565937324
+        "word": "watch",
+        "weight": 0.19162347712782293
       },
       {
-        "word": "kitchen",
-        "weight": 0.5251023565937324
+        "word": "timeless",
+        "weight": 0.1788970847891293
       },
       {
-        "word": "mug",
-        "weight": 0.5214464219851981
+        "word": "stylish",
+        "weight": 0.17323635049826172
       }
     ]
   },
@@ -273,44 +273,44 @@
     "topic": 6,
     "keywords": [
       {
-        "word": "sound",
-        "weight": 0.790526180656529
+        "word": "red",
+        "weight": 1.0539649367871398
       },
       {
-        "word": "simple",
-        "weight": 0.790526180656529
+        "word": "adding",
+        "weight": 0.26679332889982915
       },
       {
-        "word": "setup",
-        "weight": 0.790526180656529
+        "word": "color",
+        "weight": 0.24923502753450533
       },
       {
-        "word": "clear",
-        "weight": 0.7731795139395975
+        "word": "sports",
+        "weight": 0.23267272739184758
       },
       {
-        "word": "travel",
-        "weight": 0.4428513182953518
+        "word": "vibrant",
+        "weight": 0.22918643258200624
       },
       {
-        "word": "life",
-        "weight": 0.3952630903282645
+        "word": "shipping",
+        "weight": 0.224525292174955
       },
       {
-        "word": "battery",
-        "weight": 0.3952630903282645
+        "word": "sneakers",
+        "weight": 0.22230823278728176
       },
       {
-        "word": "office",
-        "weight": 0.3952630903282645
+        "word": "white",
+        "weight": 0.21936689183390043
       },
       {
-        "word": "work",
-        "weight": 0.3952630903282645
+        "word": "fast",
+        "weight": 0.21765851335732533
       },
       {
-        "word": "canceling",
-        "weight": 0.3952630903282645
+        "word": "bold",
+        "weight": 0.2031110541224023
       }
     ]
   },
@@ -318,44 +318,44 @@
     "topic": 7,
     "keywords": [
       {
-        "word": "true",
-        "weight": 0.7883818589722855
+        "word": "apple",
+        "weight": 0.5553308017759812
       },
       {
-        "word": "fits",
-        "weight": 0.7883818589722855
+        "word": "purchase",
+        "weight": 0.4580584462061728
       },
       {
-        "word": "size",
-        "weight": 0.7883818589722855
+        "word": "happy",
+        "weight": 0.36617745659471507
       },
       {
-        "word": "washes",
-        "weight": 0.7883818589722855
+        "word": "pro",
+        "weight": 0.3119473536618598
       },
       {
-        "word": "wear",
-        "weight": 0.39419092948614276
+        "word": "buy",
+        "weight": 0.28641307397335136
       },
       {
-        "word": "cotton",
-        "weight": 0.39419092948614276
+        "word": "laptop",
+        "weight": 0.1842276675488836
       },
       {
-        "word": "everyday",
-        "weight": 0.39419092948614276
+        "word": "airpods",
+        "weight": 0.18335962708874298
       },
       {
-        "word": "soft",
-        "weight": 0.39419092948614276
+        "word": "unhappy",
+        "weight": 0.1766755738510477
       },
       {
-        "word": "comfortable",
-        "weight": 0.3598340264153329
+        "word": "grey",
+        "weight": 0.16113264556078893
       },
       {
-        "word": "shirt",
-        "weight": 0.3253552099737904
+        "word": "snacking",
+        "weight": 0.16040325766989347
       }
     ]
   },
@@ -363,44 +363,44 @@
     "topic": 8,
     "keywords": [
       {
-        "word": "like",
-        "weight": 0.781678267640298
+        "word": "great",
+        "weight": 0.6813471645535755
       },
       {
-        "word": "design",
-        "weight": 0.47662349424145123
+        "word": "value",
+        "weight": 0.5886124209990228
       },
       {
-        "word": "lightweight",
-        "weight": 0.4602847674613202
+        "word": "money",
+        "weight": 0.5490316146333164
       },
       {
-        "word": "walks",
-        "weight": 0.4602847674613202
+        "word": "quality",
+        "weight": 0.29101980460650156
       },
       {
-        "word": "casual",
-        "weight": 0.4602847674613202
+        "word": "steak",
+        "weight": 0.26458368080776035
       },
       {
-        "word": "color",
-        "weight": 0.4602847674613202
+        "word": "product",
+        "weight": 0.1948894031772749
       },
       {
-        "word": "options",
-        "weight": 0.4602847674613202
+        "word": "excellent",
+        "weight": 0.16093476250080316
       },
       {
-        "word": "style",
-        "weight": 0.4602847674613202
+        "word": "green",
+        "weight": 0.14754603882126552
       },
       {
-        "word": "designed",
-        "weight": 0.4602847674613202
+        "word": "buy",
+        "weight": 0.13437360163380482
       },
       {
-        "word": "scarf",
-        "weight": 0.389323698356562
+        "word": "refreshing",
+        "weight": 0.11530973696105819
       }
     ]
   },
@@ -408,44 +408,44 @@
     "topic": 9,
     "keywords": [
       {
-        "word": "durable",
-        "weight": 0.5376167566762681
+        "word": "shirt",
+        "weight": 0.43066629759230474
       },
       {
-        "word": "saves",
-        "weight": 0.5295621186257992
+        "word": "dress",
+        "weight": 0.30556167073479307
       },
       {
-        "word": "straightforward",
-        "weight": 0.5295621186257992
+        "word": "product",
+        "weight": 0.3022253834613849
       },
       {
-        "word": "apartments",
-        "weight": 0.5295621186257992
+        "word": "men",
+        "weight": 0.25763585960425045
       },
       {
-        "word": "space",
-        "weight": 0.5295621186257992
+        "word": "occasions",
+        "weight": 0.21989232062123792
       },
       {
-        "word": "stable",
-        "weight": 0.5295621186257992
+        "word": "check",
+        "weight": 0.2089873311497106
       },
       {
-        "word": "small",
-        "weight": 0.5295621186257992
+        "word": "casual",
+        "weight": 0.20738462596296448
       },
       {
-        "word": "assembly",
-        "weight": 0.5295621186257992
+        "word": "awesome",
+        "weight": 0.20177536658579978
       },
       {
-        "word": "box",
-        "weight": 0.5052306395684374
+        "word": "comfortable",
+        "weight": 0.18222774815779963
       },
       {
-        "word": "storage",
-        "weight": 0.3709645806108113
+        "word": "wardrobe",
+        "weight": 0.17788755077005364
       }
     ]
   }

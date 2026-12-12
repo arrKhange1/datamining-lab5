@@ -1,0 +1,5 @@
+{
+  "collected_at": "2026-12-12T14:31:50.408610Z",
+  "news_sources": "public RSS feeds (BBC, NPR, Guardian, CNN, NYT)",
+  "products_sources": "dummyjson.com products API + books.toscrape.com catalogue"
+}

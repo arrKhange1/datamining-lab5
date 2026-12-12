@@ -1,5 +1,5 @@
 {
   "method": "nmf",
   "topics": 10,
-  "coherence_c_v": 0.3544768414607754
+  "coherence_c_v": 0.3667473877034438
 }

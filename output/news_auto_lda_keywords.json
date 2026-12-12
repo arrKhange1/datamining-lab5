@@ -3,44 +3,44 @@
     "topic": 0,
     "keywords": [
       {
-        "word": "experts",
-        "weight": 17.14230496131308
+        "word": "year",
+        "weight": 60.20987942151008
       },
       {
-        "word": "remote",
-        "weight": 10.96978626936212
+        "word": "reading",
+        "weight": 56.229794712280096
       },
       {
-        "word": "security",
-        "weight": 10.142294041225409
+        "word": "continue",
+        "weight": 53.42226777685442
       },
       {
-        "word": "outdated",
-        "weight": 10.142294041225409
+        "word": "city",
+        "weight": 36.50038021593982
       },
       {
-        "word": "firmware",
-        "weight": 10.142294041225409
+        "word": "best",
+        "weight": 29.951715205914766
       },
       {
-        "word": "attacks",
-        "weight": 10.142294041225409
+        "word": "life",
+        "weight": 22.46542624487032
       },
       {
-        "word": "expose",
-        "weight": 10.142294041225409
+        "word": "sports",
+        "weight": 21.20196171795603
       },
       {
-        "word": "warn",
-        "weight": 10.142294041225409
+        "word": "manchester",
+        "weight": 19.103910870367866
       },
       {
-        "word": "draw",
-        "weight": 9.142857029212404
+        "word": "past",
+        "weight": 17.96978801491602
       },
       {
-        "word": "tense",
-        "weight": 9.142857029212404
+        "word": "week",
+        "weight": 17.33263680291766
       }
     ]
   },
@@ -48,44 +48,44 @@
     "topic": 1,
     "keywords": [
       {
-        "word": "computing",
-        "weight": 15.426792305907306
+        "word": "bbc",
+        "weight": 46.63155339766958
       },
       {
-        "word": "speed",
-        "weight": 13.14294744710139
+        "word": "years",
+        "weight": 31.414476497618935
       },
       {
-        "word": "researchers",
-        "weight": 13.14294744710139
+        "word": "world",
+        "weight": 28.65855884398468
       },
       {
-        "word": "responsive",
-        "weight": 13.142343282072364
+        "word": "reading",
+        "weight": 22.685685314541107
       },
       {
-        "word": "mobile",
-        "weight": 13.142343282072364
+        "word": "continue",
+        "weight": 22.53728966961002
       },
       {
-        "word": "cloud",
-        "weight": 13.142343282072364
+        "word": "christmas",
+        "weight": 19.38118368446178
       },
       {
-        "word": "make",
-        "weight": 13.142343282072364
+        "word": "inside",
+        "weight": 18.992789426072033
       },
       {
-        "word": "apps",
-        "weight": 13.142343282072364
+        "word": "tiger",
+        "weight": 16.111072755399313
       },
       {
-        "word": "centers",
-        "weight": 12.703292835876614
+        "word": "just",
+        "weight": 13.983339763832628
       },
       {
-        "word": "free",
-        "weight": 12.142438375580817
+        "word": "ago",
+        "weight": 13.312369042214803
       }
     ]
   },
@@ -93,44 +93,44 @@
     "topic": 2,
     "keywords": [
       {
-        "word": "models",
-        "weight": 15.922184201448706
+        "word": "government",
+        "weight": 77.46087429189404
       },
       {
-        "word": "everyday",
-        "weight": 14.142482521211932
+        "word": "minister",
+        "weight": 61.950130071576844
       },
       {
-        "word": "life",
-        "weight": 14.142482521211932
+        "word": "prime",
+        "weight": 46.11099806353079
       },
       {
-        "word": "young",
-        "weight": 12.142778446296298
+        "word": "nvidia",
+        "weight": 35.111079620742586
       },
       {
-        "word": "network",
-        "weight": 12.081907013882233
+        "word": "continue",
+        "weight": 34.85410654925327
       },
       {
-        "word": "report",
-        "weight": 8.750405071181463
+        "word": "huang",
+        "weight": 34.111085982747866
       },
       {
-        "word": "local",
-        "weight": 8.225438052318198
+        "word": "burnham",
+        "weight": 33.11101244199103
       },
       {
-        "word": "routines",
-        "weight": 8.14287527630131
+        "word": "trump",
+        "weight": 32.962918987399114
       },
       {
-        "word": "bring",
-        "weight": 8.142628735428007
+        "word": "reading",
+        "weight": 31.760959287016846
       },
       {
-        "word": "authors",
-        "weight": 8.142628735428007
+        "word": "party",
+        "weight": 27.11185265780375
       }
     ]
   },
@@ -138,44 +138,44 @@
     "topic": 3,
     "keywords": [
       {
-        "word": "public",
-        "weight": 15.797602023777662
+        "word": "game",
+        "weight": 35.85876764953283
       },
       {
-        "word": "housing",
-        "weight": 12.142727645553034
+        "word": "step",
+        "weight": 22.111087167947783
       },
       {
-        "word": "promised",
-        "weight": 12.142727645553034
+        "word": "car",
+        "weight": 17.06116077130411
       },
       {
-        "word": "protests",
-        "weight": 12.142727645553034
+        "word": "space",
+        "weight": 16.558975645204242
       },
       {
-        "word": "clearer",
-        "weight": 12.142727645553034
+        "word": "musk",
+        "weight": 15.111065684764363
       },
       {
-        "word": "communication",
-        "weight": 12.142727645553034
+        "word": "players",
+        "weight": 15.047345196235716
       },
       {
-        "word": "officials",
-        "weight": 12.142727645553034
+        "word": "continue",
+        "weight": 14.61181889172008
       },
       {
-        "word": "costs",
-        "weight": 11.689709984311051
+        "word": "reading",
+        "weight": 14.3251839700572
       },
       {
-        "word": "transparency",
-        "weight": 10.142793273771579
+        "word": "rugby",
+        "weight": 14.323296194733683
       },
       {
-        "word": "lobbying",
-        "weight": 10.142793273771579
+        "word": "jump",
+        "weight": 12.11117933128929
       }
     ]
   },
@@ -183,44 +183,44 @@
     "topic": 4,
     "keywords": [
       {
-        "word": "demand",
-        "weight": 16.142580858109447
+        "word": "world",
+        "weight": 39.32680962974073
       },
       {
-        "word": "data",
-        "weight": 14.027719881124519
+        "word": "people",
+        "weight": 37.59139117980111
       },
       {
-        "word": "open",
-        "weight": 13.487689180329856
+        "word": "continue",
+        "weight": 34.4110949085423
       },
       {
-        "word": "rates",
-        "weight": 12.143351426726513
+        "word": "reading",
+        "weight": 34.164395246939556
       },
       {
-        "word": "mortgages",
-        "weight": 12.142651366656816
+        "word": "year",
+        "weight": 23.451699325841517
       },
       {
-        "word": "banks",
-        "weight": 12.142651366656816
+        "word": "cup",
+        "weight": 19.515945639612525
       },
       {
-        "word": "lending",
-        "weight": 12.142651366656816
+        "word": "home",
+        "weight": 17.99611135213827
       },
       {
-        "word": "cool",
-        "weight": 12.142651366656816
+        "word": "time",
+        "weight": 16.188048211472278
       },
       {
-        "word": "consumer",
-        "weight": 12.142651366656816
+        "word": "years",
+        "weight": 16.18680626578004
       },
       {
-        "word": "raised",
-        "weight": 12.142651366656816
+        "word": "want",
+        "weight": 15.273532461791623
       }
     ]
   },
@@ -228,44 +228,44 @@
     "topic": 5,
     "keywords": [
       {
-        "word": "improve",
-        "weight": 15.142877884652641
+        "word": "continue",
+        "weight": 22.76065860910781
       },
       {
-        "word": "routes",
-        "weight": 13.14256789456133
+        "word": "reading",
+        "weight": 22.50254866210989
       },
       {
-        "word": "biologists",
-        "weight": 13.14256789456133
+        "word": "data",
+        "weight": 19.81150906133181
       },
       {
-        "word": "birds",
-        "weight": 13.14256789456133
+        "word": "record",
+        "weight": 17.820260275851435
       },
       {
-        "word": "tracked",
-        "weight": 13.14256789456133
+        "word": "australia",
+        "weight": 16.9136788048252
       },
       {
-        "word": "coastal",
-        "weight": 13.14256789456133
+        "word": "news",
+        "weight": 16.050532037329898
       },
       {
-        "word": "migration",
-        "weight": 13.14256789456133
+        "word": "hit",
+        "weight": 14.440141869495086
       },
       {
-        "word": "wetlands",
-        "weight": 13.14256789456133
+        "word": "energy",
+        "weight": 12.994843739282619
       },
       {
-        "word": "areas",
-        "weight": 13.14256789456133
+        "word": "report",
+        "weight": 12.835099637433624
       },
       {
-        "word": "term",
-        "weight": 10.142505351254847
+        "word": "cyber",
+        "weight": 12.122626137898017
       }
     ]
   },
@@ -273,44 +273,134 @@
     "topic": 6,
     "keywords": [
       {
-        "word": "match",
-        "weight": 13.495439674520691
+        "word": "continue",
+        "weight": 49.665560886521966
       },
       {
-        "word": "tight",
-        "weight": 11.143166964865184
+        "word": "reading",
+        "weight": 47.724802020101556
       },
       {
-        "word": "won",
-        "weight": 11.14264675116107
+        "word": "time",
+        "weight": 31.882983891311724
       },
       {
-        "word": "half",
-        "weight": 11.14264675116107
+        "word": "man",
+        "weight": 26.951870755965242
       },
       {
-        "word": "late",
-        "weight": 11.14264675116107
+        "word": "year",
+        "weight": 25.629835616349414
       },
       {
-        "word": "defense",
-        "weight": 11.14264675116107
+        "word": "like",
+        "weight": 21.23121753942568
       },
       {
-        "word": "strong",
-        "weight": 11.14264675116107
+        "word": "film",
+        "weight": 18.025191675290024
       },
       {
-        "word": "goal",
-        "weight": 11.14264675116107
+        "word": "york",
+        "weight": 17.459105255799205
       },
       {
-        "word": "second",
-        "weight": 11.14264675116107
+        "word": "just",
+        "weight": 17.37776105977503
       },
       {
-        "word": "local",
-        "weight": 10.749908490202948
+        "word": "london",
+        "weight": 16.37441983256499
+      }
+    ]
+  },
+  {
+    "topic": 7,
+    "keywords": [
+      {
+        "word": "reading",
+        "weight": 29.485780703588954
+      },
+      {
+        "word": "continue",
+        "weight": 29.418866460651916
+      },
+      {
+        "word": "media",
+        "weight": 26.526583640724834
+      },
+      {
+        "word": "social",
+        "weight": 25.6536968148417
+      },
+      {
+        "word": "like",
+        "weight": 19.290818273146165
+      },
+      {
+        "word": "work",
+        "weight": 18.160052828366346
+      },
+      {
+        "word": "year",
+        "weight": 17.98549488618023
+      },
+      {
+        "word": "great",
+        "weight": 17.961192517285493
+      },
+      {
+        "word": "people",
+        "weight": 17.522502429254924
+      },
+      {
+        "word": "world",
+        "weight": 17.09277804336051
+      }
+    ]
+  },
+  {
+    "topic": 8,
+    "keywords": [
+      {
+        "word": "pro",
+        "weight": 26.5513590702049
+      },
+      {
+        "word": "continue",
+        "weight": 25.318336247734536
+      },
+      {
+        "word": "reading",
+        "weight": 25.12085008336099
+      },
+      {
+        "word": "joshua",
+        "weight": 22.11107813501982
+      },
+      {
+        "word": "apple",
+        "weight": 21.671001658760407
+      },
+      {
+        "word": "fury",
+        "weight": 21.063091247869586
+      },
+      {
+        "word": "iphone",
+        "weight": 19.111103333551174
+      },
+      {
+        "word": "prices",
+        "weight": 15.498824159147654
+      },
+      {
+        "word": "win",
+        "weight": 15.330947300346699
+      },
+      {
+        "word": "oil",
+        "weight": 12.472936864621946
       }
     ]
   }
