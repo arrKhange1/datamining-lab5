@@ -85,6 +85,9 @@ python topic_modeling.py --dataset products --method nmf --topics 10 --output pr
 python topic_modeling.py --dataset news --method lda --topics auto --output news_auto
 ```
 
+При `--topics auto` coherence считается по всему диапазону **3..20** (график и csv тоже по нему).  
+Итоговый K берётся как максимум среди **5..12**: на небольшом корпусе очень большой K часто завышает score, а темы становятся хуже читаемыми. Сырой максимум по 3..20 при этом всё равно видно в логе и на графике.
+
 Сравнение LDA и NMF на смешанном корпусе:
 
 ```bash
@@ -152,7 +155,7 @@ output/               — графики и таблицы после запус
 - Реализованы оба метода из задания: **LDA** (на `CountVectorizer`) и **NMF** (на `TfidfVectorizer`).
 - Для новостей при запуске `--dataset news --method lda --topics 8` получен coherence: **0.3400**.
 - Для товаров при запуске `--dataset products --method nmf --topics 10` получен coherence: **0.4253**.
-- В режиме автоподбора (`--topics auto`, диапазон 3..20, практический выбор 5..12) для новостей выбран **K=9** с coherence **0.3642**.
+- В режиме автоподбора (`--topics auto`) coherence считается по 3..20, а рабочий K выбирается как лучший среди 5..12; для новостей выбран **K=9** с coherence **0.3642**.
 - Сохранены артефакты анализа: `*_top_words.png`, `*_doc_topics.csv`, `*_keywords.json`, `*_coherence.json`, а также график подбора `*_coherence.png`.
 
 По кластеризации городов:
